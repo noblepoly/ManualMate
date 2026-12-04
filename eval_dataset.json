@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q01",
+    "topic": "fault_19-03",
+    "question": "What does fault code 19-03 mean and what troubleshooting action should I take?",
+    "answerable": true,
+    "ground_truth_pages": [53],
+    "expected_answer": "Fault code 19-03 is a Consistency error meaning 'Inconsistent ISO voltage values'. The troubleshooting action is to restart the inverter, and if the fault still exists, contact your dealer.",
+    "required_keywords": ["19-03", "ISO", "restart"]
+  },
+  {
+    "id": "q02",
+    "topic": "fault_31-05",
+    "question": "What is fault code 31-05 and how should it be resolved?",
+    "answerable": true,
+    "ground_truth_pages": [53],
+    "expected_answer": "Fault code 31-05 is an AC voltage error meaning 'Level-2 over-voltage of AC power'. If it occurs occasionally due to momentary grid abnormality, the inverter will resume normal operation when the grid returns to normal; if it occurs frequently, check whether the power grid is connected properly.",
+    "required_keywords": ["31-05", "over-voltage", "power grid"]
+  },
+  {
+    "id": "q03",
+    "topic": "warning_07-04",
+    "question": "What does warning code 07-04 indicate and what action is recommended?",
+    "answerable": true,
+    "ground_truth_pages": [56],
+    "expected_answer": "Warning/fault code 07-04 is an Overload warning meaning 'EPS Current Exceeds 1.5x'. The recommended action is to reduce the load at the EPS port.",
+    "required_keywords": ["07-04", "1.5", "EPS"]
+  },
+  {
+    "id": "q04",
+    "topic": "startup_sequence",
+    "question": "What is the exact step-by-step startup sequence for commissioning the INVT XD7-10KTL inverter?",
+    "answerable": true,
+    "ground_truth_pages": [22],
+    "expected_answer": "Step 1: Close the AC circuit breaker at the GRID side. Step 2: Close the DC circuit breaker at the BAT side. Step 3: Close the AC circuit breaker at the EPS side. Step 4: Turn on the PV switch of the inverter.",
+    "required_keywords": ["GRID", "BAT", "EPS", "PV"]
+  },
+  {
+    "id": "q05",
+    "topic": "5_minute_discharge_wait",
+    "question": "How long must you wait after shutting down or disconnecting the inverter before performing maintenance or other operations, and why?",
+    "answerable": true,
+    "ground_truth_pages": [2, 22, 48],
+    "expected_answer": "You must wait at least 5 minutes after disconnecting or shutting down the inverter so it can discharge any remaining electrical charge before performing maintenance or other operations.",
+    "required_keywords": ["5 minutes", "discharge"]
+  },
+  {
+    "id": "q06",
+    "topic": "battery_cable_wire_gauge",
+    "question": "What is the recommended wire gauge and maximum length for the battery power cable?",
+    "answerable": true,
+    "ground_truth_pages": [16],
+    "expected_answer": "The recommended length of the power cable between the battery and the energy storage unit is <= 1.5 m, with a wire gauge of >= 32 mm² (2AWG).",
+    "required_keywords": ["32", "2AWG", "1.5"]
+  },
+  {
+    "id": "q07",
+    "topic": "ct_vs_smart_meter",
+    "question": "Can I install both a CT (current transformer) and a smart meter at the same time?",
+    "answerable": true,
+    "ground_truth_pages": [19],
+    "expected_answer": "No, you cannot install the smart meter and CT at the same time. You must select either CT or Meter as the sensor mode.",
+    "required_keywords": ["cannot", "either", "CT", "Meter"]
+  },
+  {
+    "id": "q08",
+    "topic": "dry_io_generator_pins",
+    "question": "Which pins on the inverter's DRY IO interface should be connected to a generator's dry contact?",
+    "answerable": true,
+    "ground_truth_pages": [20],
+    "expected_answer": "Connect the generator's dry contact to pins 5 and 7 of the inverter's DRY IO interface (Pin 5 is G-VALUE1 and Pin 7 is G-VALUE2).",
+    "required_keywords": ["5", "7", "DRY IO"]
+  },
+  {
+    "id": "q09",
+    "topic": "yellow_led_meaning",
+    "question": "What does it mean when the yellow LED remains on, and what does green and yellow LED flashing indicate?",
+    "answerable": true,
+    "ground_truth_pages": [45],
+    "expected_answer": "Yellow LED remaining on means the inverter is in the off-grid state. Green and yellow LED flashing together indicates the programming process.",
+    "required_keywords": ["off-grid", "programming"]
+  },
+  {
+    "id": "q10",
+    "topic": "load_first_mode",
+    "question": "How does the Load First priority mode work in the on-grid state?",
+    "answerable": true,
+    "ground_truth_pages": [45],
+    "expected_answer": "Load First is the default priority mode. PV energy is provided to the load first; when PV energy is insufficient, the battery supplies power; when PV energy fulfills the load need, excess power is stored in the battery (and if no battery is connected or it is full, excess power is fed to the grid).",
+    "required_keywords": ["default", "load", "battery"]
+  },
+  {
+    "id": "q11",
+    "topic": "xd10ktl_vs_xd7ktl_charge_current",
+    "question": "How does the maximum battery charge and discharge current compare between the XD10KTL and XD7KTL models?",
+    "answerable": true,
+    "ground_truth_pages": [59],
+    "expected_answer": "The maximum charge and discharge current is 220 A for the XD10KTL and 175 A for the XD7KTL.",
+    "required_keywords": ["220", "175"]
+  },
+  {
+    "id": "q12",
+    "topic": "autotest_country_italy",
+    "question": "For which country setting is the AutoTest function available, and what happens if another country is selected?",
+    "answerable": true,
+    "ground_truth_pages": [38, 39],
+    "expected_answer": "The AutoTest function is only available when 'Italy' is selected on the Country Setting page. If any other country is selected, the AutoTest Setting page displays 'Not Support!'.",
+    "required_keywords": ["Italy", "Not Support"]
+  },
+  {
+    "id": "q13",
+    "topic": "dc_switch_maintenance_interval",
+    "question": "How often should the DC switch be maintained and what is the inspection procedure?",
+    "answerable": true,
+    "ground_truth_pages": [48],
+    "expected_answer": "Every six months, check whether the DC switch functions properly by turning it on and off 10 times consecutively.",
+    "required_keywords": ["six months", "10 times"]
+  },
+  {
+    "id": "q14",
+    "topic": "max_pv_input_voltage",
+    "question": "What is the maximum DC PV input voltage for the XD7-10KTL series hybrid inverter?",
+    "answerable": true,
+    "ground_truth_pages": [59],
+    "expected_answer": "The maximum DC input voltage is 600 V.",
+    "required_keywords": ["600"]
+  },
+  {
+    "id": "q15",
+    "topic": "out_of_scope_price",
+    "question": "What is the retail price in USD of the INVT XD10KTL inverter?",
+    "answerable": false,
+    "ground_truth_pages": [],
+    "expected_answer": "INSUFFICIENT_CONTEXT",
+    "required_keywords": []
+  },
+  {
+    "id": "q16",
+    "topic": "out_of_scope_warranty",
+    "question": "How many years does the standard manufacturer warranty cover for the INVT XD7-10KTL inverter?",
+    "answerable": false,
+    "ground_truth_pages": [],
+    "expected_answer": "INSUFFICIENT_CONTEXT",
+    "required_keywords": []
+  },
+  {
+    "id": "q17",
+    "topic": "out_of_scope_three_phase_30kw",
+    "question": "What is the maximum AC output current of the three-phase INVT XD30KTR commercial inverter?",
+    "answerable": false,
+    "ground_truth_pages": [],
+    "expected_answer": "INSUFFICIENT_CONTEXT",
+    "required_keywords": []
+  },
+  {
+    "id": "q18",
+    "topic": "out_of_scope_tesla_powerwall",
+    "question": "What is the exact CAN bus baud rate and pinout for connecting a Tesla Powerwall 3 to the INVT XD7-10KTL?",
+    "answerable": false,
+    "ground_truth_pages": [],
+    "expected_answer": "INSUFFICIENT_CONTEXT",
+    "required_keywords": []
+  },
+  {
+    "id": "q19",
+    "topic": "out_of_scope_solar_tax_credit",
+    "question": "Does the INVT XD10KTL qualify for the 30% US federal residential clean energy tax credit?",
+    "answerable": false,
+    "ground_truth_pages": [],
+    "expected_answer": "INSUFFICIENT_CONTEXT",
+    "required_keywords": []
+  },
+  {
+    "id": "q20",
+    "topic": "out_of_scope_firmware_release_date",
+    "question": "When is INVT planning to release firmware version 5.0 with Matter smart home support?",
+    "answerable": false,
+    "ground_truth_pages": [],
+    "expected_answer": "INSUFFICIENT_CONTEXT",
+    "required_keywords": []
+  }
+]

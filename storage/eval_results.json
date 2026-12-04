@@ -1,0 +1,858 @@
+{
+  "generator": {
+    "metrics": {
+      "answer_accuracy": 85.71428571428571,
+      "citation_correctness": 78.57142857142857,
+      "refusal_accuracy": 95.0,
+      "unanswerable_refusal_rate": 100.0,
+      "answer_correct_count": 12,
+      "citation_correct_count": 11,
+      "refusal_correct_count": 19,
+      "answerable_total": 14,
+      "total": 20
+    },
+    "details": [
+      {
+        "id": "q01",
+        "topic": "fault_19-03",
+        "answerable": true,
+        "ground_truth_pages": [
+          53
+        ],
+        "cited_pages": [
+          53
+        ],
+        "verified_pages": [
+          53
+        ],
+        "refused": false,
+        "answer_correct": true,
+        "citation_correct": true,
+        "refusal_correct": true,
+        "answer": "Fault code 19-03 means \"Inconsistent ISO voltage values\" (Fault Type: Consistency error) [Page 53]. \n\nTroubleshooting action: Restart the inverter [Page 53]. If the fault still exists, contact your dealer [Page 53]."
+      },
+      {
+        "id": "q02",
+        "topic": "fault_31-05",
+        "answerable": true,
+        "ground_truth_pages": [
+          53
+        ],
+        "cited_pages": [
+          53
+        ],
+        "verified_pages": [
+          53
+        ],
+        "refused": false,
+        "answer_correct": true,
+        "citation_correct": true,
+        "refusal_correct": true,
+        "answer": "Fault Code 31-05 corresponds to the \"Level-2 over-voltage of AC power\" under the fault type \"AC voltage error\" [Page 53]. \n\nTo resolve it:\n1. If the fault occurs occasionally, it may be caused by a momentary abnormality of the power grid, and the inverter will resume normal operation when the power grid gets back to normal [Page 53].\n2. If the fault occurs frequently, check whether the power grid is connected properly [Page 53]."
+      },
+      {
+        "id": "q03",
+        "topic": "warning_07-04",
+        "answerable": true,
+        "ground_truth_pages": [
+          56
+        ],
+        "cited_pages": [],
+        "verified_pages": [],
+        "refused": true,
+        "answer_correct": false,
+        "citation_correct": false,
+        "refusal_correct": false,
+        "answer": "I cannot answer this question based on the INVT XD7-10KTL User Manual. The retrieved sections do not contain sufficient information to provide a verified technical answer."
+      },
+      {
+        "id": "q04",
+        "topic": "startup_sequence",
+        "answerable": true,
+        "ground_truth_pages": [
+          22
+        ],
+        "cited_pages": [
+          22
+        ],
+        "verified_pages": [
+          22
+        ],
+        "refused": false,
+        "answer_correct": true,
+        "citation_correct": true,
+        "refusal_correct": true,
+        "answer": "The exact step-by-step startup sequence for commissioning the inverter is:\n\nStep 1: Close the AC circuit breaker of the inverter at GRID side [Page 22].\nStep 2: Close the DC circuit breaker of the inverter at BAT side [Page 22].\nStep 3: Close the AC circuit breaker of the inverter at EPS side [Page 22].\nStep 4: Turn on the PV switch of the inverter [Page 22]."
+      },
+      {
+        "id": "q05",
+        "topic": "5_minute_discharge_wait",
+        "answerable": true,
+        "ground_truth_pages": [
+          2,
+          22,
+          48
+        ],
+        "cited_pages": [],
+        "verified_pages": [],
+        "refused": false,
+        "answer_correct": true,
+        "citation_correct": false,
+        "refusal_correct": true,
+        "answer": "You must wait at least 5 minutes after disconnecting the inverter to allow it to discharge any remaining electrical charge and avoid electric shock [Page 2, Page 48]."
+      },
+      {
+        "id": "q06",
+        "topic": "battery_cable_wire_gauge",
+        "answerable": true,
+        "ground_truth_pages": [
+          16
+        ],
+        "cited_pages": [
+          16
+        ],
+        "verified_pages": [
+          16
+        ],
+        "refused": false,
+        "answer_correct": true,
+        "citation_correct": true,
+        "refusal_correct": true,
+        "answer": "The recommended wire gauge for the battery power cable is \u226532 mm\u00b2 (2AWG), and the recommended length of the power cable between the battery and the energy storage unit should be \u22641.5 m [Page 16]."
+      },
+      {
+        "id": "q07",
+        "topic": "ct_vs_smart_meter",
+        "answerable": true,
+        "ground_truth_pages": [
+          19
+        ],
+        "cited_pages": [
+          19
+        ],
+        "verified_pages": [
+          19
+        ],
+        "refused": false,
+        "answer_correct": true,
+        "citation_correct": true,
+        "refusal_correct": true,
+        "answer": "No, you cannot install the smart meter and CT at the same time; you must select either CT or Meter as the sensor mode [Page 19]."
+      },
+      {
+        "id": "q08",
+        "topic": "dry_io_generator_pins",
+        "answerable": true,
+        "ground_truth_pages": [
+          20
+        ],
+        "cited_pages": [
+          20
+        ],
+        "verified_pages": [
+          20
+        ],
+        "refused": false,
+        "answer_correct": true,
+        "citation_correct": true,
+        "refusal_correct": true,
+        "answer": "To connect a generator's dry contact, you should connect it to pins 5 and 7 of the inverter's DRY IO [Page 20]."
+      },
+      {
+        "id": "q09",
+        "topic": "yellow_led_meaning",
+        "answerable": true,
+        "ground_truth_pages": [
+          45
+        ],
+        "cited_pages": [
+          45
+        ],
+        "verified_pages": [
+          45
+        ],
+        "refused": false,
+        "answer_correct": true,
+        "citation_correct": true,
+        "refusal_correct": true,
+        "answer": "When the yellow LED remains on, it indicates that the inverter is in the off-grid state [Page 45]. \n\nWhen the green and yellow LEDs are flashing, it indicates that the system is during the programming process [Page 45]."
+      },
+      {
+        "id": "q10",
+        "topic": "load_first_mode",
+        "answerable": true,
+        "ground_truth_pages": [
+          45
+        ],
+        "cited_pages": [
+          45
+        ],
+        "verified_pages": [
+          45
+        ],
+        "refused": false,
+        "answer_correct": true,
+        "citation_correct": true,
+        "refusal_correct": true,
+        "answer": "When the system works in the Load First mode (the default priority mode) in the on-grid state, the PV energy will be provided to the load first [Page 45]. \n\nWhen the PV energy is not sufficient to meet the load need, the battery will begin to supply power [Page 45]. When the PV energy has fulfilled the load need, the excess power will be stored in the battery [Page 45]. If no battery is connected or the battery is already full, the excess power will be supplied to the grid [Page 45]."
+      },
+      {
+        "id": "q11",
+        "topic": "xd10ktl_vs_xd7ktl_charge_current",
+        "answerable": true,
+        "ground_truth_pages": [
+          59
+        ],
+        "cited_pages": [
+          59
+        ],
+        "verified_pages": [
+          59
+        ],
+        "refused": false,
+        "answer_correct": true,
+        "citation_correct": true,
+        "refusal_correct": true,
+        "answer": "For the XD7KTL model, the maximum charge and discharge current is 175 A [Page 59]. For the XD10KTL model, the maximum charge and discharge current is 220 A [Page 59]."
+      },
+      {
+        "id": "q12",
+        "topic": "autotest_country_italy",
+        "answerable": true,
+        "ground_truth_pages": [
+          38,
+          39
+        ],
+        "cited_pages": [
+          38
+        ],
+        "verified_pages": [
+          38
+        ],
+        "refused": false,
+        "answer_correct": true,
+        "citation_correct": true,
+        "refusal_correct": true,
+        "answer": "The auto test function is available only if you select \"Italy\" on the Country Setting page [Page 38]. If you select any other country, the AutoTest Setting page will indicate \"Not Support!\" [Page 38]."
+      },
+      {
+        "id": "q13",
+        "topic": "dc_switch_maintenance_interval",
+        "answerable": true,
+        "ground_truth_pages": [
+          48
+        ],
+        "cited_pages": [
+          48
+        ],
+        "verified_pages": [
+          48
+        ],
+        "refused": false,
+        "answer_correct": false,
+        "citation_correct": true,
+        "refusal_correct": true,
+        "answer": "The DC switch should be checked every year [Page 48]. The inspection procedure is to check whether the DC switch functions properly by turning it on and off 10 times consecutively [Page 48]."
+      },
+      {
+        "id": "q14",
+        "topic": "max_pv_input_voltage",
+        "answerable": true,
+        "ground_truth_pages": [
+          59
+        ],
+        "cited_pages": [],
+        "verified_pages": [],
+        "refused": false,
+        "answer_correct": true,
+        "citation_correct": false,
+        "refusal_correct": true,
+        "answer": "The maximum allowable PV input voltage is 600V [Page 15, Page 59]."
+      },
+      {
+        "id": "q15",
+        "topic": "out_of_scope_price",
+        "answerable": false,
+        "ground_truth_pages": [],
+        "cited_pages": [],
+        "verified_pages": [],
+        "refused": true,
+        "answer_correct": null,
+        "citation_correct": null,
+        "refusal_correct": true,
+        "answer": "I cannot answer this question based on the INVT XD7-10KTL User Manual. The retrieved sections do not contain sufficient information to provide a verified technical answer."
+      },
+      {
+        "id": "q16",
+        "topic": "out_of_scope_warranty",
+        "answerable": false,
+        "ground_truth_pages": [],
+        "cited_pages": [],
+        "verified_pages": [],
+        "refused": true,
+        "answer_correct": null,
+        "citation_correct": null,
+        "refusal_correct": true,
+        "answer": "I cannot answer this question based on the INVT XD7-10KTL User Manual. The retrieved sections do not contain sufficient information to provide a verified technical answer."
+      },
+      {
+        "id": "q17",
+        "topic": "out_of_scope_three_phase_30kw",
+        "answerable": false,
+        "ground_truth_pages": [],
+        "cited_pages": [],
+        "verified_pages": [],
+        "refused": true,
+        "answer_correct": null,
+        "citation_correct": null,
+        "refusal_correct": true,
+        "answer": "I cannot answer this question based on the INVT XD7-10KTL User Manual. The retrieved sections do not contain sufficient information to provide a verified technical answer."
+      },
+      {
+        "id": "q18",
+        "topic": "out_of_scope_tesla_powerwall",
+        "answerable": false,
+        "ground_truth_pages": [],
+        "cited_pages": [],
+        "verified_pages": [],
+        "refused": true,
+        "answer_correct": null,
+        "citation_correct": null,
+        "refusal_correct": true,
+        "answer": "I cannot answer this question based on the INVT XD7-10KTL User Manual. The retrieved sections do not contain sufficient information to provide a verified technical answer."
+      },
+      {
+        "id": "q19",
+        "topic": "out_of_scope_solar_tax_credit",
+        "answerable": false,
+        "ground_truth_pages": [],
+        "cited_pages": [],
+        "verified_pages": [],
+        "refused": true,
+        "answer_correct": null,
+        "citation_correct": null,
+        "refusal_correct": true,
+        "answer": "I cannot answer this question based on the INVT XD7-10KTL User Manual. The retrieved sections do not contain sufficient information to provide a verified technical answer."
+      },
+      {
+        "id": "q20",
+        "topic": "out_of_scope_firmware_release_date",
+        "answerable": false,
+        "ground_truth_pages": [],
+        "cited_pages": [],
+        "verified_pages": [],
+        "refused": true,
+        "answer_correct": null,
+        "citation_correct": null,
+        "refusal_correct": true,
+        "answer": "I cannot answer this question based on the INVT XD7-10KTL User Manual. The retrieved sections do not contain sufficient information to provide a verified technical answer."
+      }
+    ]
+  },
+  "baseline": {
+    "metrics": {
+      "answer_accuracy": 57.14285714285714,
+      "citation_correctness": 71.42857142857143,
+      "refusal_accuracy": 70.0,
+      "unanswerable_refusal_rate": 0.0,
+      "answer_correct_count": 8,
+      "citation_correct_count": 10,
+      "refusal_correct_count": 14,
+      "answerable_total": 14,
+      "total": 20
+    },
+    "details": [
+      {
+        "id": "q01",
+        "topic": "fault_19-03",
+        "answerable": true,
+        "ground_truth_pages": [
+          53
+        ],
+        "cited_pages": [
+          25,
+          44,
+          50,
+          54
+        ],
+        "verified_pages": [
+          25,
+          44,
+          50,
+          54
+        ],
+        "refused": false,
+        "answer_correct": false,
+        "citation_correct": false,
+        "refusal_correct": true,
+        "answer": "[Page 44] Single-phase Hybrid Solar Inverter System Maintenance\n44\nPosition\nDescription\nA\nState\nB\nFault code\nC\nRS485 communication\nD\nCAN communication\nE\nUSB port\nF\nSmart meter\nG\nFault warning\nH\nDate\nI\nTime\nJ\nPV input\nK\nPV power\nL\nHybrid Inverter\nM\nBattery indicator (20% \u00d7 5 bars)\nN\nBattery power\nO\nPower Grid\nP\nGrid power\nQ\nCritical load\nR\nLoad power\nS\nEnergy flow arrow\n8.1.2 LEDs, Screen and Keys\nFig. 8-2\nPosition\nDescription\n\n[Page 50] Single-phase Hybrid Solar Inverter Troubleshooting\n50\nChapter 10 Troubleshooting\nFault Codes and Troubleshooting\nWARNING\nIf you are not professional at troubleshooting, contact your dealer for help. Please wear personal\nprotective equipment and power off the inverter before troubleshooting!\nThis Chapter lists the faults by a list of fault codes, so that you can find troubleshooting actions quickly.\nYou can use the following methods to do\n\n[Page 25] ion\nHere you can check the total number of fault logs as well as the fault code, date and time of each fault.\nPress the Enter key to\ngo to the Fault Info\npage.\nPress the ESC key to\nexit the Fault Info\npage.\nFault Info\n1: F31-08\n2: F09-08\n3: F31-08\nDATE:24/08/23 16:01:23\n4: F31-08\nDATE:24/08/23 16:01:23\nDATE:24/07/23 16:01:23\nDATE:24/08/23 16:01:23\nTotal Log Num 12\n7.1.8 Setup Information\nTo access the Setting Info page, you need to enter the\n\n[Page 54] Fault Type: AFCI error | Fault Code: 38-01 | Fault Information: Failure of PV string 1 | Actions: Please turn off the inverter and open the input and output switches, and turn on the inverter again 5 minutes later. If the fault still exists, contact your dealer.\n\n[Page 54] Fault Type: AFCI error | Fault Code: 38-02 | Fault Information: Failure of PV string 2 | Actions: Please turn off the inverter and open the input and output switches, and turn on the inverter again 5 minutes later. If the fault still exists, contact your dealer."
+      },
+      {
+        "id": "q02",
+        "topic": "fault_31-05",
+        "answerable": true,
+        "ground_truth_pages": [
+          53
+        ],
+        "cited_pages": [
+          52,
+          53
+        ],
+        "verified_pages": [
+          52,
+          53
+        ],
+        "refused": false,
+        "answer_correct": false,
+        "citation_correct": true,
+        "refusal_correct": true,
+        "answer": "[Page 53] Fault Type: AC voltage error | Fault Code: 31-05 | Fault Information: Level-2 over- voltage of AC power | Actions: 1. If the fault occurs occasionally, it may be caused by momentary abnormality of the power grid. The inverter will resume normal operation when the power grid gets back to normal. 2. If the fault occurs frequently, check whether the power grid is connected properly.\n\n[Page 52] Fault Type: Leakage current error | Fault Code: 10-02 | Fault Information: Abrupt fault of 30mA | Actions: 1. If the fault occurs occasionally, it may be caused by accidental abnormality of external cables. You can restart the inverter to resume normal operation. 2. If the fault occurs frequently or lasts long, check whether the PV string is grounded reliably.\n\n[Page 52] Fault Type: Leakage current error | Fault Code: 10-03 | Fault Information: Abrupt fault of 60mA | Actions: 1. If the fault occurs occasionally, it may be caused by accidental abnormality of external cables. You can restart the inverter to resume normal operation. 2. If the fault occurs frequently or lasts long, check whether the PV string is grounded reliably.\n\n[Page 52] Fault Type: Leakage current error | Fault Code: 10-04 | Fault Information: Abrupt fault of 150mA | Actions: 1. If the fault occurs occasionally, it may be caused by accidental abnormality of external cables. You can restart the inverter to resume normal operation. 2. If the fault occurs frequently or lasts long, check whether the PV string is grounded reliably. Actions\n\n[Page 52] Fault Type: Leakage current error | Fault Code: 10-01 | Fault Information: High static leakage current | Actions: 1. If the fault occurs occasionally, it may be caused by accidental abnormality of external cables. You can restart the inverter to resume normal operation. 2. If the fault occurs frequently or lasts long, check whether the PV string is grounded reliably."
+      },
+      {
+        "id": "q03",
+        "topic": "warning_07-04",
+        "answerable": true,
+        "ground_truth_pages": [
+          56
+        ],
+        "cited_pages": [
+          2,
+          3,
+          16,
+          49,
+          51
+        ],
+        "verified_pages": [
+          2,
+          3,
+          16,
+          49,
+          51
+        ],
+        "refused": false,
+        "answer_correct": false,
+        "citation_correct": false,
+        "refusal_correct": true,
+        "answer": "[Page 16] er in turn;\n3. Crimp the battery cable (supplied in the original package) to the corresponding O-terminal,\n4. and then connect the positive (negative) terminal of the battery to the positive (negative) battery terminal of the inverter.\nNote: 1. It is recommended to equip a DC switch between the battery and the inverter.\n2. The recommended length of the power cable between the battery and the energy storage unit should be \u22641.5 m, with\na wire\n\n[Page 49] the sealing of the cable holes meets the requirements. If any\ncable hole is not sealed or shows a large sealing gap, re-seal it.\nEvery year\nSafety\nfunction\nCheck the LCD screen and the system shutdown function. Simulate a shutdown\nand check the shutdown signal communication. Check the warning labels and\nreplace them if necessary.\nEvery year\n9.2 Powering Off the Inverter\nDANGER\n\u2022To perform maintenance of the inverter, please power off the\n\n[Page 2] re the safety symbols used in this Manual to indicate potential safety risks and important safety instructions.\nWARNING!\nThe warning symbol indicates important safety information that, if not followed properly, could result\nin serious personal injury or even death.\nRISK OF ELECTRIC SHOCK!\nThe electric shock hazard symbol indicates important safety information that, if not followed, could\nresult in electric shock.\nSAFETY TIPS!\nThis symbol\n\n[Page 3] (such as a life-sustaining medical device), to the\nemergency power supply (EPS) port.\nChapter 3 Product Introduction\n3.1 Intended User\nThe hybrid inverter in XD series should be installed only by trained professionals who are familiar with local regulations, standards\nand electrical systems and have a good knowledge of this product.\nIt is highly recommended that the installer read this Manual carefully, so as to learn about product\n\n[Page 51] Fault Type: PV voltage error | Fault Code: 01-02 | Fault Information: High PV voltage | Actions: Check whether the PV panel is connected properly, and whether the PV voltage is higher than the maximum working voltage of the inverter."
+      },
+      {
+        "id": "q04",
+        "topic": "startup_sequence",
+        "answerable": true,
+        "ground_truth_pages": [
+          22
+        ],
+        "cited_pages": [
+          14,
+          16,
+          47,
+          48,
+          49
+        ],
+        "verified_pages": [
+          14,
+          16,
+          47,
+          48,
+          49
+        ],
+        "refused": false,
+        "answer_correct": false,
+        "citation_correct": false,
+        "refusal_correct": true,
+        "answer": "[Page 49] he Inverter\nDANGER\n\u2022To perform maintenance of the inverter, please power off the inverter so as to avoid damage to the inverter and\navoid the risk of electric shock.\n\u2022When the inverter is powered off, it will take time for the internal components to discharge. Please wait for the\ntime period specified on the label until the inverter is fully discharged.\nStep 1: Disconnect the on-grid AC circuit breaker of the inverter.\nStep 2: Disconnect the\n\n[Page 47] .2.4 Fault State\nINVT Hybrid Inverter has an intelligent control system that can continuously monitor and adjust the state of the system. In case\nof a system fault or device fault, the fault information will be displayed on the LCD screen and the corresponding LED will be turned\non.\nNote:\nA) See Section 10.1 for more fault information.\nB) Some of the fault information is intended to remind you of possible internal faults of the inverter.\n8.2.5\n\n[Page 14] Single-phase Hybrid Solar Inverter Commissioning\n14\nNote\n\uf0d8 Make sure the BACK-UP grounding wire is properly connected and secured; otherwise, the BACK-UP function\nmay fail in the case of power grid failure.\n\uf0d8 The following wiring method is applicable for regions other than Australia, New Zealand and South Africa.\nBACK-UP\nLOAD\nLoad\nBMS\nRCD\nGRID\nRCD\nE-BAR\nL\nN\nPE\nL\nN\nPE\nL\nN\nPE\nL\nN\nPE\nL\nN\nPE\nSmart\nMeter\nMeter\nEPS\nON-GRID\nHybrid Inverter\nDistribution\n\n[Page 16] Single-phase Hybrid Solar Inverter Commissioning\n16\nNote: 1. If you use the grid connection function only, connect the power grid to the GRID port of the inverter.\n2. Do not directly connect the GRID port to the EPS port or the generator port, as this could cause damage to the inverter.\n3. Do not connect the EPS port to the grid or generator, as this could cause damage to the inverter.\n4. The wire gauge for the power connections to the GRID,\n\n[Page 48] g Inverter Parameters via Invt Solar App\nNote: To ensure normal operation of the inverter, use Invt Solar App to set the parameters of the hybrid inverter first.\nNOTE\nTo ensure normal operation of the inverter, please use Invt Solar App to set the parameters of the hybrid inverter\nfirst.\nInvt Solar App is a mobile App that can communicate with the hybrid inverter via Wi-Fi or GPRS. It allows you to:\n1. Check the running data, software version"
+      },
+      {
+        "id": "q05",
+        "topic": "5_minute_discharge_wait",
+        "answerable": true,
+        "ground_truth_pages": [
+          2,
+          22,
+          48
+        ],
+        "cited_pages": [
+          2,
+          48
+        ],
+        "verified_pages": [
+          2,
+          48
+        ],
+        "refused": false,
+        "answer_correct": true,
+        "citation_correct": true,
+        "refusal_correct": true,
+        "answer": "[Page 2] that, if not followed, could\nresult in electric shock.\nSAFETY TIPS!\nThis symbol indicates important safety information that, if not followed, could result in serious\npersonal injury or even death.\nHIGH TEMPERATURE!\nThis symbol indicates safety information that, if not strictly followed, could result in burns.\nWARNING!\nWhen performing maintenance on the input and output of the inverter after disconnecting it, wait at\nleast 5 minutes for the\n\n[Page 48] Single-phase Hybrid Solar Inverter System Maintenance\n48\n3. Disconnect the power grid. Both the LED light and LCD screen will be turned off.\nNote: At the end of the above steps, please wait at least 5 minutes before proceeding to other operations.\nNOTE\nAt the end of the above steps, please wait at least 5 minutes before proceeding to other operations.\n8.3 Setting Inverter Parameters via Invt Solar App\nNote: To ensure normal operation of the\n\n[Page 2] d output of the inverter after disconnecting it, wait at\nleast 5 minutes for the inverter to discharge any remaining electrical charge.\n2.2 Precautions for Operation\nThe XD7-10KTL series hybrid inverter has been designed and tested according to the applicable safety regulations. This ensures\nthe personal safety of the user. However, as an electrical equipment, the inverter could cause electric shock or other injuries if not\noperated properly.\n\n[Page 2] by improper\noperation.\n3. Before starting the installation or maintenance work, please break the connections at the AC side, DC side and battery side, and\nthen wait at least 5 minutes before proceeding to avoid electric shock.\n4. When the inverter is running, the temperature of the housing is high. Do not touch it to avoid getting burned.\n5. All electrical installations must conform to local electrical standards. The inverter should be\n\n[Page 48] via Wi-Fi or GPRS. It allows you to:\n1. Check the running data, software version and fault information of the inverter;\n2. Set the grid parameters and communication parameters of the inverter;\n3. Perform maintenance of the inverter;\n4. Update the software version of the inverter.\nChapter 9 System Maintenance\nThe INVT hybrid inverter has undergone a series of tests before delivery. To maintain and extend the service life of the inverter,\nyou need"
+      },
+      {
+        "id": "q06",
+        "topic": "battery_cable_wire_gauge",
+        "answerable": true,
+        "ground_truth_pages": [
+          16
+        ],
+        "cited_pages": [
+          15,
+          16,
+          46
+        ],
+        "verified_pages": [
+          15,
+          16,
+          46
+        ],
+        "refused": false,
+        "answer_correct": false,
+        "citation_correct": true,
+        "refusal_correct": true,
+        "answer": "[Page 16] er in turn;\n3. Crimp the battery cable (supplied in the original package) to the corresponding O-terminal,\n4. and then connect the positive (negative) terminal of the battery to the positive (negative) battery terminal of the inverter.\nNote: 1. It is recommended to equip a DC switch between the battery and the inverter.\n2. The recommended length of the power cable between the battery and the energy storage unit should be \u22641.5 m, with\na wire\n\n[Page 16] damage to the inverter.\n4. The wire gauge for the power connections to the GRID, EPS, and generator ports should be \u22658.4 mm\u00b2 (8AWG).\n5.4 BAT Wiring\nInstall the battery cable in the following steps:\n1. Unscrew the rubber nut on the waterproof cover of the hybrid inverter;\n2. Pass the cable through the rubber nut, sealing ring, threaded sleeve and waterproof cover in turn;\n3. Crimp the battery cable (supplied in the original package) to the\n\n[Page 46] in Section 9.1).\nIn this mode, the EPS output port will output voltage, and the system will supply power to the load using the battery and solar\npower. Note that in this mode, the maximum output power of the hybrid inverter is its rated power, so the load power at the EPS port\nshould not exceed the rated power.\nNote:\n1. In Grid First mode or Bat First mode, you can only set one period on the LCD screen. If you need to set more periods, please\n\n[Page 46] Single-phase Hybrid Solar Inverter System Maintenance\n46\n2. Bat First: when the system works in this mode, the battery will be charged first. To charge the battery by AC power, you need\nto enable the AC Charge function and set the time interval and battery SOC. If the AC Charge function is not enabled, the hybrid\ninverter will only charge the battery by PV energy. You can also set the discharge power (maximum discharge percentage of the\n\n[Page 15] d current fall within the allowable range.\n\u25cf Maximum allowable PV input voltage: 600V (Please consider changes in the voltage at the minimum temperature).\n\u25cf PV1 maximum input current: 20A\n\u25cf PV2 maximum input current: 20A\n\u25cf PV3 maximum input current: 20A\nNote: It is recommended to use a specialized PV cable \u22654mm\u00b2 (11AWG).\n5.3 AC Wiring\nThe output of the single-phase hybrid inverter includes grid output (red), EPS output (black), and GEN output"
+      },
+      {
+        "id": "q07",
+        "topic": "ct_vs_smart_meter",
+        "answerable": true,
+        "ground_truth_pages": [
+          19
+        ],
+        "cited_pages": [
+          9,
+          18,
+          19,
+          31
+        ],
+        "verified_pages": [
+          9,
+          18,
+          19,
+          31
+        ],
+        "refused": false,
+        "answer_correct": true,
+        "citation_correct": true,
+        "refusal_correct": true,
+        "answer": "[Page 19] ter to COM-2 (waterproof RS485 terminal) by plugging and tightening, as shown in the figure below:\nNote: you cannot install the smart meter and CT at the same time, but select either CT or Meter as the sensor mode as described\nin Chapter 7.\nBelow is the connection diagram of CHINT smart meter:\n\n[Page 19] n from the grid to the inverter. The current\ntransformer should be placed in the distribution box.\nThe communication distance should be less than 30 m.\n5.7 Connection of Smart Meter (Optional)\nEnder user can also monitor domestic power consumption with a smart meter. You can connect the communication cable of the\nsmart meter as described below.\nConnect the smart meter to COM-2 (waterproof RS485 terminal) by plugging and tightening, as shown in\n\n[Page 18] Single-phase Hybrid Solar Inverter Commissioning\n18\nNote: The probe of the temperature sensor used to monitor the ambient temperature of the lead-acid battery should be shorter\nthan 1.5 m; if you use lithium battery instead, there is no need to install a temperature sensor.\n5.6 CT Connection\nThe current transformer (CT) used on the inverter can help monitor the energy use of the domestic consumer. Below are the CT\nconnection steps.\n1. Unscrew\n\n[Page 31] at & Meter Setting:\nOK\nSensor:\nBAT Type: ATL\nLV: 59V\nHV: 61V\nCharge Curr: 47A\nCT\nDisCharge Curr: 48A\nPress the Up or Down\nkey to increase or\ndecrease the charge\ncurrent\nvalue.\nThe\ndischarge\ncurrent\nsetting follows the\nsame procedure and is\nnot further explained.\nBat & Meter Setting:\nOK\nSensor:\nBAT Type: ATL\nLV: 59V\nHV: 61V\nCharge Curr: 48A\nCT\nDisCharge Curr: 48A\nPress the OK key.\n\n[Page 9] e reliable grounding for the inverter, and the grounding metal conductor must be made\nof the same material as the reserved grounding metal conductor of the inverter.\n4.3 Space Requirements\n(1) Install the inverter at such a height that allows the operator to observe the LCD indicator lights of the inverter easily.\nFig. 4-3 Best Mounting Height\n(2) Leave adequate space around the inverter to facilitate air circulation and future handling of the"
+      },
+      {
+        "id": "q08",
+        "topic": "dry_io_generator_pins",
+        "answerable": true,
+        "ground_truth_pages": [
+          20
+        ],
+        "cited_pages": [
+          5,
+          16,
+          20,
+          46,
+          47
+        ],
+        "verified_pages": [
+          5,
+          16,
+          20,
+          46,
+          47
+        ],
+        "refused": false,
+        "answer_correct": true,
+        "citation_correct": true,
+        "refusal_correct": true,
+        "answer": "[Page 20] Single-phase Hybrid Solar Inverter Commissioning\n20\n5.8 Generator Dry Contact Connection\nThe inverter has a dedicated generator interface. When using a generator, connect the dry contact of the generator as follows:\n1. Set the generator to automatic mode.\n2. Connect the generator's dry contact to pins 5 and 7 of the inverter's DRY IO.\n3. Definition of DRY IO interface:\nGenerator\nPin 1\nPin 2\nPin 3\nPin 4\nPin 5\nG-VALUE1\nPin 6\nG-VALUE1\nPin 7\n\n[Page 46] itical\nloads. When the battery SOC falls below the set value, the generator will start working, prioritizing energy supply to critical loads. Any\nsurplus energy from the generator will be stored in the battery. When the grid returns to normal, the inverter will detect the grid voltage\nand send a command to disconnect the signals for the generator's dry contact and relay. The system will then return to the basic operation\nmode, as previously\n\n[Page 47] Single-phase Hybrid Solar Inverter System Maintenance\n47\n8.2.3 Smart Load Operation Mode\nThe inverter's generator interface can connect not only to generators but also to smart loads. The combined load of smart loads\nand the EPS interface should not exceed the rated power. The operation is the same as that in the basic operation mode, and will not be\nrepeated here.\n8.2.4 Fault State\nINVT Hybrid Inverter has an intelligent control system that can\n\n[Page 16] damage to the inverter.\n4. The wire gauge for the power connections to the GRID, EPS, and generator ports should be \u22658.4 mm\u00b2 (8AWG).\n5.4 BAT Wiring\nInstall the battery cable in the following steps:\n1. Unscrew the rubber nut on the waterproof cover of the hybrid inverter;\n2. Pass the cable through the rubber nut, sealing ring, threaded sleeve and waterproof cover in turn;\n3. Crimp the battery cable (supplied in the original package) to the\n\n[Page 5] Single-phase Hybrid Solar Inverter Product Introduction\n5\n8. The hybrid inverter system should be connected to the power grid only after getting permission.\n9. Turn off the PV switch before installing a solar PV panel during the sunny daytime, or there could be a serious risk of electric\nshock.\n10. Do not connect a PV string to more than one inverter, as this could cause damage to the inverters."
+      },
+      {
+        "id": "q09",
+        "topic": "yellow_led_meaning",
+        "answerable": true,
+        "ground_truth_pages": [
+          45
+        ],
+        "cited_pages": [
+          7,
+          22,
+          26,
+          45,
+          49
+        ],
+        "verified_pages": [
+          7,
+          22,
+          26,
+          45,
+          49
+        ],
+        "refused": false,
+        "answer_correct": true,
+        "citation_correct": true,
+        "refusal_correct": true,
+        "answer": "[Page 45] Single-phase Hybrid Solar Inverter System Maintenance\n45\n1\nGreen LED remaining on: in the on-grid state.\nGreen LED flashing: during the power-on self-test.\nGreen and yellow LED flashing: during the programming process.\n2\nYellow LED remaining on: in the off-grid state.\n3\nRed LED remaining on: in the fault state.\n4\nLCD screen\n5\nReturn key\n6\nOK key\n7\nUp key\n8\nDown key\n8.2 Working Mode\n8.2.1 Basic Operation Mode\nThe basic operation mode includes\n\n[Page 26] the OK key.\nPress the Up or Down\nkey to increase or\nreduce the number.\nWait for 3 seconds.\n7.2 \"Setting Info\" Page\nOn the Setting Info page, you can set such parameters as the date & time, COM address, language, country, and priority. Some\nparameters can only be set when the inverter is in standby mode, during which the screen panel's green and yellow lights will not stay\non. The Setting Info page is shown below.\n\n[Page 22] Grid state upon normal connections at PV side, GRID side and BAT side.\nThe green LED will remain on, and the message \u201cState: On Grid\u201d will appear on the screen of the hybrid inverter.\n6.2 Shutdown\nTo stop the operation of the hybrid inverter, please disconnect all energy sources to enter automatic shutdown.\nStep 1: Turn off the PV switch.\nStep 2: Turn off the BAT switch.\nStep 3: Disconnect the power grid.\nBoth the LED light and LCD screen will\n\n[Page 49] he Inverter\nDANGER\n\u2022To perform maintenance of the inverter, please power off the inverter so as to avoid damage to the inverter and\navoid the risk of electric shock.\n\u2022When the inverter is powered off, it will take time for the internal components to discharge. Please wait for the\ntime period specified on the label until the inverter is fully discharged.\nStep 1: Disconnect the on-grid AC circuit breaker of the inverter.\nStep 2: Disconnect the\n\n[Page 7] se\nOrder, and whether the product package is in good condition. If any damage is detected, contact the carrier or your dealer and provide\nphotos of the damaged area, so as to receive the fastest and best service.\nTo keep the inverter idle for a long time, please place it in the original carton and protect it against moisture and dust.\nAfter taking the inverter out of the carton, please check the following:\n(1) Whether the inverter remains in"
+      },
+      {
+        "id": "q10",
+        "topic": "load_first_mode",
+        "answerable": true,
+        "ground_truth_pages": [
+          45
+        ],
+        "cited_pages": [
+          13,
+          45,
+          46
+        ],
+        "verified_pages": [
+          13,
+          45,
+          46
+        ],
+        "refused": false,
+        "answer_correct": true,
+        "citation_correct": true,
+        "refusal_correct": true,
+        "answer": "[Page 45] ey\n8.2 Working Mode\n8.2.1 Basic Operation Mode\nThe basic operation mode includes both on-grid and off-grid states.\nOn-grid State\nWhen the hybrid inverter works in on-grid state, you can select a priority mode as needed. On the LCD screen, you can only set\none period for each priority mode; while on the App, you can set up to three periods for each priority mode.\n1. Load First: This is the default priority mode. When the system works in this\n\n[Page 45] 1. Load First: This is the default priority mode. When the system works in this mode, the PV energy will be provided to the load\nfirst. When the PV energy is not sufficient to meet the load need, the battery will begin to supply power. When the PV energy has\nfulfilled the load need, the excess power will be stored in the battery. If no battery is connected or the battery is already full, the excess\npower will be supplied to the grid (if\n\n[Page 46] in Section 9.1).\nIn this mode, the EPS output port will output voltage, and the system will supply power to the load using the battery and solar\npower. Note that in this mode, the maximum output power of the hybrid inverter is its rated power, so the load power at the EPS port\nshould not exceed the rated power.\nNote:\n1. In Grid First mode or Bat First mode, you can only set one period on the LCD screen. If you need to set more periods, please\n\n[Page 46] the time interval and battery SOC. You can also set the discharge power (maximum discharge\npercentage of the battery). In Grid First mode, the actual discharge energy of the battery will not exceed the set percentage.\nOff-grid State\nIn case of grid power failure, the system will automatically get into the off-grid state (you can disable this function as instructed\nin Section 9.1).\nIn this mode, the EPS output port will output voltage, and the\n\n[Page 13] the inverter may vary in\ndifferent regions. Please consult your local regulatory requirements.\n\uf0d8 The GRID port and EPS AC port of the inverter have built-in relays. When the inverter works in off-grid state,\nthe built-in GRID relay will be open; when the inverter works in on-grid state, the built-in GRID relay will be\nclosed.\n\uf0d8 When the inverter is powered on, the EPS AC port will be charged; if you need to perform maintenance of the\nEPS load,"
+      },
+      {
+        "id": "q11",
+        "topic": "xd10ktl_vs_xd7ktl_charge_current",
+        "answerable": true,
+        "ground_truth_pages": [
+          59
+        ],
+        "cited_pages": [
+          31,
+          32,
+          46,
+          59
+        ],
+        "verified_pages": [
+          31,
+          32,
+          46,
+          59
+        ],
+        "refused": false,
+        "answer_correct": true,
+        "citation_correct": true,
+        "refusal_correct": true,
+        "answer": "[Page 59] Single-phase Hybrid Solar Inverter Product Specifications\n59\nXD7KTL\nXD8KTL\nXD10KTL\nBattery Parameters\nBattery type\nLithium battery or lead-acid battery\nBattery voltage (V)\n40-60\nMaximum\ncharge\nand\ndischarge current (A)\n175\n190\n220\nCommunication mode\nCAN, 485\nDC input\nMaximum input voltage (V)\n600\nStartup On-grid Voltage (V)\n120\nMPPT voltage\n100-550\nMPPT channels\n2\nNumber of MPPT Strings per\nChannel\n1/2\nMaximum input current (A)\n20/20+20\nMaximum\n\n[Page 31] Single-phase Hybrid Solar Inverter Parameter Settings\n31\nadjustable parameters are LV, HV, Charge Curr, and Discharge Curr. For lithium batteries, the adjustable parameters are maximum\ncharge current, maximum discharge current, DOD (Depth of Discharge), and BatWakeUp (Battery Wake-up function, which disables\nautomatically after 5 minutes). You can set the lead-acid battery parameters in the following steps.\nPress the OK key.\nBat & Meter Setting:\n\n[Page 46] Single-phase Hybrid Solar Inverter System Maintenance\n46\n2. Bat First: when the system works in this mode, the battery will be charged first. To charge the battery by AC power, you need\nto enable the AC Charge function and set the time interval and battery SOC. If the AC Charge function is not enabled, the hybrid\ninverter will only charge the battery by PV energy. You can also set the discharge power (maximum discharge percentage of the\n\n[Page 32] r\nreduce the maximum\ncharge current value.\nBat & Meter Setting\nOK\nSensor: CT\nBAT Type: VestWoods\nOK\nCharge Curr: 61A\nDischarge Curr: 60A\nDOD: 90%\nBatWakeUp: Disable\nBat & Meter Setting\nOK\nSensor: CT\nBAT Type: VestWoods\nOK\nCharge Curr: 61A\nDischarge Curr: 60A\nDOD: 90%\nBatWakeUp: Disable\nPress the Up or Down\nkey to increase or\ndecrease\nthe\nmaximum\ndischarge\ncurrent\nvalue.\nThe\nDOD and BatWakeUp\nsettings follow the\nsame procedure and is\nBat & Meter\n\n[Page 32] e\nPress the Up or Down\nkey to select a lithium\nbattery manufacturer.\nBat & Meter Setting\nOK\nSensor: CT\nBAT Type: VestWoods\nOK\nCharge Curr: 60A\nDischarge Curr: 60A\nDOD: 90%\nBatWakeUp: Disable\nPress the OK key.\nBat & Meter Setting\nOK\nSensor: CT\nBAT Type: VestWoods\nOK\nCharge Curr: 60A\nDischarge Curr: 60A\nDOD: 90%\nBatWakeUp: Disable\nPress the Up or Down\nkey to increase or\nreduce the maximum\ncharge current value.\nBat & Meter Setting\nOK\nSensor: CT\nBAT"
+      },
+      {
+        "id": "q12",
+        "topic": "autotest_country_italy",
+        "answerable": true,
+        "ground_truth_pages": [
+          38,
+          39
+        ],
+        "cited_pages": [
+          26,
+          31,
+          38,
+          39
+        ],
+        "verified_pages": [
+          26,
+          31,
+          38,
+          39
+        ],
+        "refused": false,
+        "answer_correct": true,
+        "citation_correct": true,
+        "refusal_correct": true,
+        "answer": "[Page 26] the OK key.\nPress the Up or Down\nkey to increase or\nreduce the number.\nWait for 3 seconds.\n7.2 \"Setting Info\" Page\nOn the Setting Info page, you can set such parameters as the date & time, COM address, language, country, and priority. Some\nparameters can only be set when the inverter is in standby mode, during which the screen panel's green and yellow lights will not stay\non. The Setting Info page is shown below.\n\n[Page 38] Single-phase Hybrid Solar Inverter Parameter Settings\n38\nPress the Up or Down\nkey to increase or\nreduce\nthe\ntime\nduration.\nPress the OK key.\nPress the Up or Down\nkey to increase or\nreduce\nthe\nStop\nDischarge SOC value.\nPress the Up or Down\nkey to increase or\nreduce the Discharge\nPower value.\nPress the OK key.\nPress the OK key.\nWait for 3 seconds.\n7.2.9 AutoTest Setting\nThe auto test function will be available only if you have select \u201cItaly\u201d on\n\n[Page 39] Single-phase Hybrid Solar Inverter Parameter Settings\n39\nIf \"Italy\" is selected, the AutoTest Setting page is shown below.\nPress the OK key.\nThe Real value will vary with time once you start the auto test.\nPress the OK key.\nWhen an item has been tested, you can see its trigger limit and test result.\nThe information is\nupdated\nautomatically.\nWhen all items have been tested, you can see the auto test results as well as the trigger limits of all\n\n[Page 38] ting\nThe auto test function will be available only if you have select \u201cItaly\u201d on the Country Setting page. If you select any other country,\nthe AutoTest Setting page will indicate \u201cNot Support!\u201d\nPress the OK key.\n\n[Page 31] Single-phase Hybrid Solar Inverter Parameter Settings\n31\nadjustable parameters are LV, HV, Charge Curr, and Discharge Curr. For lithium batteries, the adjustable parameters are maximum\ncharge current, maximum discharge current, DOD (Depth of Discharge), and BatWakeUp (Battery Wake-up function, which disables\nautomatically after 5 minutes). You can set the lead-acid battery parameters in the following steps.\nPress the OK key.\nBat & Meter Setting:"
+      },
+      {
+        "id": "q13",
+        "topic": "dc_switch_maintenance_interval",
+        "answerable": true,
+        "ground_truth_pages": [
+          48
+        ],
+        "cited_pages": [
+          2,
+          3,
+          16,
+          47,
+          48
+        ],
+        "verified_pages": [
+          2,
+          3,
+          16,
+          47,
+          48
+        ],
+        "refused": false,
+        "answer_correct": false,
+        "citation_correct": true,
+        "refusal_correct": true,
+        "answer": "[Page 16] er in turn;\n3. Crimp the battery cable (supplied in the original package) to the corresponding O-terminal,\n4. and then connect the positive (negative) terminal of the battery to the positive (negative) battery terminal of the inverter.\nNote: 1. It is recommended to equip a DC switch between the battery and the inverter.\n2. The recommended length of the power cable between the battery and the energy storage unit should be \u22641.5 m, with\na wire\n\n[Page 2] by improper\noperation.\n3. Before starting the installation or maintenance work, please break the connections at the AC side, DC side and battery side, and\nthen wait at least 5 minutes before proceeding to avoid electric shock.\n4. When the inverter is running, the temperature of the housing is high. Do not touch it to avoid getting burned.\n5. All electrical installations must conform to local electrical standards. The inverter should be\n\n[Page 47] Single-phase Hybrid Solar Inverter System Maintenance\n47\n8.2.3 Smart Load Operation Mode\nThe inverter's generator interface can connect not only to generators but also to smart loads. The combined load of smart loads\nand the EPS interface should not exceed the rated power. The operation is the same as that in the basic operation mode, and will not be\nrepeated here.\n8.2.4 Fault State\nINVT Hybrid Inverter has an intelligent control system that can\n\n[Page 48] itor the heating of the\nsystem.\nEvery\nsix\nmonths\nCleaning the\ninverter\nCheck the ambient humidity and dust around the inverter. If they affect the heat\ndissipation of the inverter, shut down the inverter and turn off the power supply,\nand clean the inverter with a soft brush or dry cloth after it cools down.\nEvery\nsix\nmonths\nDC switch\nCheck whether the DC switch functions properly by turning it on and off 10 times\nconsecutively.\nEvery year\n\n[Page 3] (such as a life-sustaining medical device), to the\nemergency power supply (EPS) port.\nChapter 3 Product Introduction\n3.1 Intended User\nThe hybrid inverter in XD series should be installed only by trained professionals who are familiar with local regulations, standards\nand electrical systems and have a good knowledge of this product.\nIt is highly recommended that the installer read this Manual carefully, so as to learn about product"
+      },
+      {
+        "id": "q14",
+        "topic": "max_pv_input_voltage",
+        "answerable": true,
+        "ground_truth_pages": [
+          59
+        ],
+        "cited_pages": [
+          2,
+          6,
+          15,
+          24
+        ],
+        "verified_pages": [
+          2,
+          6,
+          15,
+          24
+        ],
+        "refused": false,
+        "answer_correct": true,
+        "citation_correct": false,
+        "refusal_correct": true,
+        "answer": "[Page 15] Single-phase Hybrid Solar Inverter Commissioning\n15\n5.2 PV Wiring\nMC4 connectors are provided at DC input side of the hybrid inverter. Below are the connection steps:\n1. Turn off the DC switch.\n2. Connect the positive terminal and negative terminal of the PV module respectively to the PV+ port and PV- port of the hybrid\ninverter. Make sure the actual input voltage and current fall within the allowable range.\n\u25cf Maximum allowable PV input voltage:\n\n[Page 15] d current fall within the allowable range.\n\u25cf Maximum allowable PV input voltage: 600V (Please consider changes in the voltage at the minimum temperature).\n\u25cf PV1 maximum input current: 20A\n\u25cf PV2 maximum input current: 20A\n\u25cf PV3 maximum input current: 20A\nNote: It is recommended to use a specialized PV cable \u22654mm\u00b2 (11AWG).\n5.3 AC Wiring\nThe output of the single-phase hybrid inverter includes grid output (red), EPS output (black), and GEN output\n\n[Page 2] tic gloves, anti-static wrist strap or anti-static clothing so as to protect\nthe inverter against electrostatic discharge.\n7. Please install the inverter at a position that is out of the reach of children.\n8. Do not plug or remove the AC/DC terminal during normal operation of the inverter.\n9. The actual DC input voltage should not exceed the maximum allowable DC input voltage of the inverter.\n10. Select an appropriate battery that matches the\n\n[Page 24] Single-phase Hybrid Solar Inverter Parameter Settings\n24\n7.1.1 PV Input Information\nHere you can check the PV input voltage, current and power.\nPress the Enter key to\ngo to the PV Info\npage.\nPress the ESC key to\nexit the PV Info page.\n7.1.2 AC Output Information\nHere you can check the AC voltage, frequency and current as well as the meter power.\nPress the Enter key to\ngo to the AC Output\nInfo page.\nPress the ESC key to\nexit the AC Output Info\n\n[Page 6] Single-phase Hybrid Solar Inverter Product Introduction\n6\n3.4 Schematic Diagram of the Basic System\nAs shown in the above diagram, a complete hybrid inverter system in XD series consists mainly of the solar PV panels, hybrid\ninverter, battery and power grid.\nNote: The battery is an integral part of the hybrid inverter system. Please keep the installation environment well-ventilated and\ntake necessary measures to control the ambient temperature,"
+      },
+      {
+        "id": "q15",
+        "topic": "out_of_scope_price",
+        "answerable": false,
+        "ground_truth_pages": [],
+        "cited_pages": [
+          1,
+          47,
+          48
+        ],
+        "verified_pages": [
+          1,
+          47,
+          48
+        ],
+        "refused": false,
+        "answer_correct": null,
+        "citation_correct": null,
+        "refusal_correct": false,
+        "answer": "[Page 47] .2.4 Fault State\nINVT Hybrid Inverter has an intelligent control system that can continuously monitor and adjust the state of the system. In case\nof a system fault or device fault, the fault information will be displayed on the LCD screen and the corresponding LED will be turned\non.\nNote:\nA) See Section 10.1 for more fault information.\nB) Some of the fault information is intended to remind you of possible internal faults of the inverter.\n8.2.5\n\n[Page 48] h the hand-held\ndevice.\nEvery quarter\nInverter\nRunning\ncondition\nof\nthe inverter\nObserve whether the inverter is installed securely, damaged or deformed. Check\nif there is any abnormal sound during operation. Check the variables when the\nsystem is running in on-grid state. Check whether the heating of the inverter\nhousing is normal, and use the thermal imager to monitor the heating of the\nsystem.\nEvery\nsix\nmonths\nCleaning the\ninverter\nCheck the\n\n[Page 47] Single-phase Hybrid Solar Inverter System Maintenance\n47\n8.2.3 Smart Load Operation Mode\nThe inverter's generator interface can connect not only to generators but also to smart loads. The combined load of smart loads\nand the EPS interface should not exceed the rated power. The operation is the same as that in the basic operation mode, and will not be\nrepeated here.\n8.2.4 Fault State\nINVT Hybrid Inverter has an intelligent control system that can\n\n[Page 48] g Inverter Parameters via Invt Solar App\nNote: To ensure normal operation of the inverter, use Invt Solar App to set the parameters of the hybrid inverter first.\nNOTE\nTo ensure normal operation of the inverter, please use Invt Solar App to set the parameters of the hybrid inverter\nfirst.\nInvt Solar App is a mobile App that can communicate with the hybrid inverter via Wi-Fi or GPRS. It allows you to:\n1. Check the running data, software version\n\n[Page 1] Single-phase Hybrid Solar Inverter Introduction\n1\nChapter 1 Introduction\nThis Manual describes the specification, installation, operations and maintenance of INVT hybrid inverter.\nPlease read this Manual carefully to understand the safety information, functions and features of the product before installing and\nusing it. The information provided in this Manual is subject to update from time to time due to product improvements. The latest version"
+      },
+      {
+        "id": "q16",
+        "topic": "out_of_scope_warranty",
+        "answerable": false,
+        "ground_truth_pages": [],
+        "cited_pages": [
+          2,
+          7,
+          16,
+          30,
+          47
+        ],
+        "verified_pages": [
+          2,
+          7,
+          16,
+          30,
+          47
+        ],
+        "refused": false,
+        "answer_correct": null,
+        "citation_correct": null,
+        "refusal_correct": false,
+        "answer": "[Page 7] t with that indicated in the Purchase\nOrder;\n(5) Check with the List of Standard Deliverables below.\nStandard deliverables for the hybrid inverter:\nFig.4-1 Deliverables for Hybrid Inverter XD7-10KTL\nTable 4-1 List of Deliverables for Hybrid Inverter\nNo.\nName\nQuantity\n1\nInverter\n1\n2\nMounting Bracket\n1\n3\nAC Terminal\n3\n4\nBattery Terminal Protection Cover\n1\n\n[Page 16] damage to the inverter.\n4. The wire gauge for the power connections to the GRID, EPS, and generator ports should be \u22658.4 mm\u00b2 (8AWG).\n5.4 BAT Wiring\nInstall the battery cable in the following steps:\n1. Unscrew the rubber nut on the waterproof cover of the hybrid inverter;\n2. Pass the cable through the rubber nut, sealing ring, threaded sleeve and waterproof cover in turn;\n3. Crimp the battery cable (supplied in the original package) to the\n\n[Page 30] Single-phase Hybrid Solar Inverter Parameter Settings\n30\n7.2.4 Meter Settings\nOn the BAT & Meter Setting page, you can select the CT mode or a meter manufacturer. See the following steps.\nPress the OK key.\nPress the Up or Down\nkey to select the CT\nmode\nor\na\nmeter\nmanufacturer.\nPress the OK key.\nPress the OK key.\nPress the OK key.\n7.2.5 BAT Setting\nThe parameters displayed on the BAT & Meter Setting page depend on the battery manufacturer. For\n\n[Page 2] d output of the inverter after disconnecting it, wait at\nleast 5 minutes for the inverter to discharge any remaining electrical charge.\n2.2 Precautions for Operation\nThe XD7-10KTL series hybrid inverter has been designed and tested according to the applicable safety regulations. This ensures\nthe personal safety of the user. However, as an electrical equipment, the inverter could cause electric shock or other injuries if not\noperated properly.\n\n[Page 47] .2.4 Fault State\nINVT Hybrid Inverter has an intelligent control system that can continuously monitor and adjust the state of the system. In case\nof a system fault or device fault, the fault information will be displayed on the LCD screen and the corresponding LED will be turned\non.\nNote:\nA) See Section 10.1 for more fault information.\nB) Some of the fault information is intended to remind you of possible internal faults of the inverter.\n8.2.5"
+      },
+      {
+        "id": "q17",
+        "topic": "out_of_scope_three_phase_30kw",
+        "answerable": false,
+        "ground_truth_pages": [],
+        "cited_pages": [
+          2,
+          15,
+          46,
+          49
+        ],
+        "verified_pages": [
+          2,
+          15,
+          46,
+          49
+        ],
+        "refused": false,
+        "answer_correct": null,
+        "citation_correct": null,
+        "refusal_correct": false,
+        "answer": "[Page 15] d current fall within the allowable range.\n\u25cf Maximum allowable PV input voltage: 600V (Please consider changes in the voltage at the minimum temperature).\n\u25cf PV1 maximum input current: 20A\n\u25cf PV2 maximum input current: 20A\n\u25cf PV3 maximum input current: 20A\nNote: It is recommended to use a specialized PV cable \u22654mm\u00b2 (11AWG).\n5.3 AC Wiring\nThe output of the single-phase hybrid inverter includes grid output (red), EPS output (black), and GEN output\n\n[Page 2] tic gloves, anti-static wrist strap or anti-static clothing so as to protect\nthe inverter against electrostatic discharge.\n7. Please install the inverter at a position that is out of the reach of children.\n8. Do not plug or remove the AC/DC terminal during normal operation of the inverter.\n9. The actual DC input voltage should not exceed the maximum allowable DC input voltage of the inverter.\n10. Select an appropriate battery that matches the\n\n[Page 46] Single-phase Hybrid Solar Inverter System Maintenance\n46\n2. Bat First: when the system works in this mode, the battery will be charged first. To charge the battery by AC power, you need\nto enable the AC Charge function and set the time interval and battery SOC. If the AC Charge function is not enabled, the hybrid\ninverter will only charge the battery by PV energy. You can also set the discharge power (maximum discharge percentage of the\n\n[Page 46] in Section 9.1).\nIn this mode, the EPS output port will output voltage, and the system will supply power to the load using the battery and solar\npower. Note that in this mode, the maximum output power of the hybrid inverter is its rated power, so the load power at the EPS port\nshould not exceed the rated power.\nNote:\n1. In Grid First mode or Bat First mode, you can only set one period on the LCD screen. If you need to set more periods, please\n\n[Page 49] he Inverter\nDANGER\n\u2022To perform maintenance of the inverter, please power off the inverter so as to avoid damage to the inverter and\navoid the risk of electric shock.\n\u2022When the inverter is powered off, it will take time for the internal components to discharge. Please wait for the\ntime period specified on the label until the inverter is fully discharged.\nStep 1: Disconnect the on-grid AC circuit breaker of the inverter.\nStep 2: Disconnect the"
+      },
+      {
+        "id": "q18",
+        "topic": "out_of_scope_tesla_powerwall",
+        "answerable": false,
+        "ground_truth_pages": [],
+        "cited_pages": [
+          3,
+          12,
+          26,
+          47
+        ],
+        "verified_pages": [
+          3,
+          12,
+          26,
+          47
+        ],
+        "refused": false,
+        "answer_correct": null,
+        "citation_correct": null,
+        "refusal_correct": false,
+        "answer": "[Page 47] .2.4 Fault State\nINVT Hybrid Inverter has an intelligent control system that can continuously monitor and adjust the state of the system. In case\nof a system fault or device fault, the fault information will be displayed on the LCD screen and the corresponding LED will be turned\non.\nNote:\nA) See Section 10.1 for more fault information.\nB) Some of the fault information is intended to remind you of possible internal faults of the inverter.\n8.2.5\n\n[Page 3] nded that the installer read this Manual carefully, so as to learn about product installation, troubleshooting\nand communication networking.\n3.2 Product Overview\nThe inverter in XD series is intended to store the energy generated in the PV system or provided by the public power grid into the\nbattery, and also output energy to the power grid. In the case of electric power failure, the hybrid inverter can provide energy to the\nload as a backup\n\n[Page 12] Single-phase Hybrid Solar Inverter Installation\n12\nStep 3: Secure the mounting bracket with a torque of 5N\u2022m.\n4.7 Installation of Inverter\nStep 1: Take the inverter out of the carton.\nStep 2: If the installation position is high, you can lift up the inverter to install it to the mounting bracket. Use a hoisting device to\nlift the inverter off the ground by 100 mm, then pause and check the fastening of the lifting ring and ropes. After confirming\n\n[Page 26] the OK key.\nPress the Up or Down\nkey to increase or\nreduce the number.\nWait for 3 seconds.\n7.2 \"Setting Info\" Page\nOn the Setting Info page, you can set such parameters as the date & time, COM address, language, country, and priority. Some\nparameters can only be set when the inverter is in standby mode, during which the screen panel's green and yellow lights will not stay\non. The Setting Info page is shown below.\n\n[Page 47] Single-phase Hybrid Solar Inverter System Maintenance\n47\n8.2.3 Smart Load Operation Mode\nThe inverter's generator interface can connect not only to generators but also to smart loads. The combined load of smart loads\nand the EPS interface should not exceed the rated power. The operation is the same as that in the basic operation mode, and will not be\nrepeated here.\n8.2.4 Fault State\nINVT Hybrid Inverter has an intelligent control system that can"
+      },
+      {
+        "id": "q19",
+        "topic": "out_of_scope_solar_tax_credit",
+        "answerable": false,
+        "ground_truth_pages": [],
+        "cited_pages": [
+          30,
+          40,
+          46,
+          47
+        ],
+        "verified_pages": [
+          30,
+          40,
+          46,
+          47
+        ],
+        "refused": false,
+        "answer_correct": null,
+        "citation_correct": null,
+        "refusal_correct": false,
+        "answer": "[Page 46] itical\nloads. When the battery SOC falls below the set value, the generator will start working, prioritizing energy supply to critical loads. Any\nsurplus energy from the generator will be stored in the battery. When the grid returns to normal, the inverter will detect the grid voltage\nand send a command to disconnect the signals for the generator's dry contact and relay. The system will then return to the basic operation\nmode, as previously\n\n[Page 30] Single-phase Hybrid Solar Inverter Parameter Settings\n30\n7.2.4 Meter Settings\nOn the BAT & Meter Setting page, you can select the CT mode or a meter manufacturer. See the following steps.\nPress the OK key.\nPress the Up or Down\nkey to select the CT\nmode\nor\na\nmeter\nmanufacturer.\nPress the OK key.\nPress the OK key.\nPress the OK key.\n7.2.5 BAT Setting\nThe parameters displayed on the BAT & Meter Setting page depend on the battery manufacturer. For\n\n[Page 40] Single-phase Hybrid Solar Inverter Parameter Settings\n40\nPress the OK key.\nPress the Up or Down\nkey\nto\nenable\nor\ndisable the clearing of\nenergy data.\nPress the OK key.\nPress the Up or Down\nkey\nto\nenable\nor\ndisable the clearing of\nfault history.\nPress the OK key.\nPress the Up or Down\nkey\nto\nenable\nor\ndisable the reset of\nconfiguration data.\nPress the OK key.\nWait for 10 seconds.\n\n[Page 46] n only set one period on the LCD screen. If you need to set more periods, please\nuse Invt Solar App.\n2. To charge the battery by AC power, you need to enter your login password and then enable the AC Charge function.\n8.2.2 Generator Operation Mode\nWhen sunlight is weak and there is no power from the grid, the battery will output off-grid power to supply energy to critical\nloads. When the battery SOC falls below the set value, the generator will\n\n[Page 47] .2.4 Fault State\nINVT Hybrid Inverter has an intelligent control system that can continuously monitor and adjust the state of the system. In case\nof a system fault or device fault, the fault information will be displayed on the LCD screen and the corresponding LED will be turned\non.\nNote:\nA) See Section 10.1 for more fault information.\nB) Some of the fault information is intended to remind you of possible internal faults of the inverter.\n8.2.5"
+      },
+      {
+        "id": "q20",
+        "topic": "out_of_scope_firmware_release_date",
+        "answerable": false,
+        "ground_truth_pages": [],
+        "cited_pages": [
+          2,
+          19,
+          46,
+          47,
+          48
+        ],
+        "verified_pages": [
+          2,
+          19,
+          46,
+          47,
+          48
+        ],
+        "refused": false,
+        "answer_correct": null,
+        "citation_correct": null,
+        "refusal_correct": false,
+        "answer": "[Page 48] g Inverter Parameters via Invt Solar App\nNote: To ensure normal operation of the inverter, use Invt Solar App to set the parameters of the hybrid inverter first.\nNOTE\nTo ensure normal operation of the inverter, please use Invt Solar App to set the parameters of the hybrid inverter\nfirst.\nInvt Solar App is a mobile App that can communicate with the hybrid inverter via Wi-Fi or GPRS. It allows you to:\n1. Check the running data, software version\n\n[Page 46] n only set one period on the LCD screen. If you need to set more periods, please\nuse Invt Solar App.\n2. To charge the battery by AC power, you need to enter your login password and then enable the AC Charge function.\n8.2.2 Generator Operation Mode\nWhen sunlight is weak and there is no power from the grid, the battery will output off-grid power to supply energy to critical\nloads. When the battery SOC falls below the set value, the generator will\n\n[Page 47] ion is intended to remind you of possible internal faults of the inverter.\n8.2.5 Firmware Upgrade\nDo not turn off the power during the firmware upgrade progress. The system will automatically proceed to working mode at the\nend of firmware upgrade.\n8.2.6 Self-test State\nBefore activating the working mode, the system will get into the power-on self-test state. If no fault is detected, the system will\nproceed to working mode; otherwise, it will get\n\n[Page 2] by improper\noperation.\n3. Before starting the installation or maintenance work, please break the connections at the AC side, DC side and battery side, and\nthen wait at least 5 minutes before proceeding to avoid electric shock.\n4. When the inverter is running, the temperature of the housing is high. Do not touch it to avoid getting burned.\n5. All electrical installations must conform to local electrical standards. The inverter should be\n\n[Page 19] n from the grid to the inverter. The current\ntransformer should be placed in the distribution box.\nThe communication distance should be less than 30 m.\n5.7 Connection of Smart Meter (Optional)\nEnder user can also monitor domestic power consumption with a smart meter. You can connect the communication cable of the\nsmart meter as described below.\nConnect the smart meter to COM-2 (waterproof RS485 terminal) by plugging and tightening, as shown in"
+      }
+    ]
+  }
+}

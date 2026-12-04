@@ -1,0 +1,1332 @@
+[
+  {
+    "chunk_id": "p1_c1",
+    "page_num": 1,
+    "text": "Single-phase Hybrid Solar Inverter Introduction\n1\nChapter 1 Introduction\nThis Manual describes the specification, installation, operations and maintenance of INVT hybrid inverter.\nPlease read this Manual carefully to understand the safety information, functions and features of the product before installing and\nusing it. The information provided in this Manual is subject to update from time to time due to product improvements. The latest version"
+  },
+  {
+    "chunk_id": "p1_c2",
+    "page_num": 1,
+    "text": "ject to update from time to time due to product improvements. The latest version\nand more product information are available on our official website."
+  },
+  {
+    "chunk_id": "p2_c1",
+    "page_num": 2,
+    "text": "Single-phase Hybrid Solar Inverter Product Introduction\n2\nChapter 2 Safety Precautions\nImproper use may result in risk of electric shock or burns. This Manual provides important instructions for installation and\nmaintenance of the product. Please read this Manual carefully before using the product, and keep it for future reference.\n2.1 Safety Symbols\nThe following are the safety symbols used in this Manual to indicate potential safety risks and"
+  },
+  {
+    "chunk_id": "p2_c2",
+    "page_num": 2,
+    "text": "re the safety symbols used in this Manual to indicate potential safety risks and important safety instructions.\nWARNING!\nThe warning symbol indicates important safety information that, if not followed properly, could result\nin serious personal injury or even death.\nRISK OF ELECTRIC SHOCK!\nThe electric shock hazard symbol indicates important safety information that, if not followed, could\nresult in electric shock.\nSAFETY TIPS!\nThis symbol"
+  },
+  {
+    "chunk_id": "p2_c3",
+    "page_num": 2,
+    "text": "that, if not followed, could\nresult in electric shock.\nSAFETY TIPS!\nThis symbol indicates important safety information that, if not followed, could result in serious\npersonal injury or even death.\nHIGH TEMPERATURE!\nThis symbol indicates safety information that, if not strictly followed, could result in burns.\nWARNING!\nWhen performing maintenance on the input and output of the inverter after disconnecting it, wait at\nleast 5 minutes for the"
+  },
+  {
+    "chunk_id": "p2_c4",
+    "page_num": 2,
+    "text": "d output of the inverter after disconnecting it, wait at\nleast 5 minutes for the inverter to discharge any remaining electrical charge.\n2.2 Precautions for Operation\nThe XD7-10KTL series hybrid inverter has been designed and tested according to the applicable safety regulations. This ensures\nthe personal safety of the user. However, as an electrical equipment, the inverter could cause electric shock or other injuries if not\noperated properly."
+  },
+  {
+    "chunk_id": "p2_c5",
+    "page_num": 2,
+    "text": "inverter could cause electric shock or other injuries if not\noperated properly. Please operate the inverter in accordance with the following requirements:\n1. The wiring, installation and commissioning work should be carried out by professionals.\n2. Be sure to read this Manual before operating the product. We shall not be held liable for any failure or loss caused by improper\noperation.\n3. Before starting the installation or maintenance work,"
+  },
+  {
+    "chunk_id": "p2_c6",
+    "page_num": 2,
+    "text": "by improper\noperation.\n3. Before starting the installation or maintenance work, please break the connections at the AC side, DC side and battery side, and\nthen wait at least 5 minutes before proceeding to avoid electric shock.\n4. When the inverter is running, the temperature of the housing is high. Do not touch it to avoid getting burned.\n5. All electrical installations must conform to local electrical standards. The inverter should be"
+  },
+  {
+    "chunk_id": "p2_c7",
+    "page_num": 2,
+    "text": "installations must conform to local electrical standards. The inverter should be connected to the power grid by\nprofessionals with the permission of the local power provider.\n6. During the installation, insulated tools and personal protective equipment should be used to ensure personal safety. To touch\nthe electronic components of the inverter, please wear anti-static gloves, anti-static wrist strap or anti-static clothing so as to protect\nthe"
+  },
+  {
+    "chunk_id": "p2_c8",
+    "page_num": 2,
+    "text": "tic gloves, anti-static wrist strap or anti-static clothing so as to protect\nthe inverter against electrostatic discharge.\n7. Please install the inverter at a position that is out of the reach of children.\n8. Do not plug or remove the AC/DC terminal during normal operation of the inverter.\n9. The actual DC input voltage should not exceed the maximum allowable DC input voltage of the inverter.\n10. Select an appropriate battery that matches the"
+  },
+  {
+    "chunk_id": "p2_c9",
+    "page_num": 2,
+    "text": "nput voltage of the inverter.\n10. Select an appropriate battery that matches the system, and set the battery type correctly. If you select a battery that does not\nmatch the hybrid inverter, the system cannot run."
+  },
+  {
+    "chunk_id": "p3_c1",
+    "page_num": 3,
+    "text": "Single-phase Hybrid Solar Inverter Product Introduction\n3\n11. If the battery has been completely discharged, please strictly follow the User Manual of the battery to charge the battery.\n12. For system maintenance service, please contact our local authorized service personnel or our after-sales personnel.\n13. The hybrid inverter system should be connected to the power grid only after getting permission.\n14. Turn off the PV switch before"
+  },
+  {
+    "chunk_id": "p3_c2",
+    "page_num": 3,
+    "text": "the power grid only after getting permission.\n14. Turn off the PV switch before installing a solar PV panel during the sunny daytime, or there could be a serious risk of electric\nshock.\n15. Do not connect a PV string to more than one inverter, as this could cause damage to the inverters.\n16. Do not connect a device that relies on continuous and stable power supply (such as a life-sustaining medical device), to the\nemergency power supply (EPS)"
+  },
+  {
+    "chunk_id": "p3_c3",
+    "page_num": 3,
+    "text": "(such as a life-sustaining medical device), to the\nemergency power supply (EPS) port.\nChapter 3 Product Introduction\n3.1 Intended User\nThe hybrid inverter in XD series should be installed only by trained professionals who are familiar with local regulations, standards\nand electrical systems and have a good knowledge of this product.\nIt is highly recommended that the installer read this Manual carefully, so as to learn about product"
+  },
+  {
+    "chunk_id": "p3_c4",
+    "page_num": 3,
+    "text": "nded that the installer read this Manual carefully, so as to learn about product installation, troubleshooting\nand communication networking.\n3.2 Product Overview\nThe inverter in XD series is intended to store the energy generated in the PV system or provided by the public power grid into the\nbattery, and also output energy to the power grid. In the case of electric power failure, the hybrid inverter can provide energy to the\nload as a backup"
+  },
+  {
+    "chunk_id": "p3_c5",
+    "page_num": 3,
+    "text": "ic power failure, the hybrid inverter can provide energy to the\nload as a backup power supply.\nThis Manual applies to the following hybrid inverter models:\nXD7KTL\\XD8KTL\\XD10KTL\nOverview:"
+  },
+  {
+    "chunk_id": "p4_c1",
+    "page_num": 4,
+    "text": "Single-phase Hybrid Solar Inverter Product Introduction\n4\nNo.\nDescription\nNo.\nDescription\n1\nBattery Terminal\n2\nPV+ Input Terminal\n3\nPV- Input Terminal\n4\nCOM-1 (RS485 / Wi-Fi / GPRS\ncommunication)\n5\nCOM-2 (Smart meter RS485\ncommunication)\n6\nUSB Port (Software Upgrade)\n7\nDRM's RJ45 Interface\n8\nCT's RJ45 Interface\n9\nGenerator Dry Contact\n10\nBMS lithium battery communication &\nNTC\n11\nCAN1 (Parallel Communication)\n12\nCAN2 (Parallel Communication)\n13"
+  },
+  {
+    "chunk_id": "p4_c2",
+    "page_num": 4,
+    "text": "ation &\nNTC\n11\nCAN1 (Parallel Communication)\n12\nCAN2 (Parallel Communication)\n13\nGEN Terminal\n14\nGRID Terminal\n15\nEPS Terminal\n16\nBreather Valve\n17\nPE Grounding Point\n18\nPV DC Switch\n19\nLCD Screen\n20\nLED Indicator Light\n21\nFunction Keys\n/\n/\n3.3 Safety Instructions\n1. Be sure to read this Manual before operating the product. We shall not be held liable for any failure or loss caused by improper\noperation.\n2. Select an appropriate battery that"
+  },
+  {
+    "chunk_id": "p4_c3",
+    "page_num": 4,
+    "text": "lure or loss caused by improper\noperation.\n2. Select an appropriate battery that matches the system, and set the battery type correctly. If you select a battery that does not\nmatch the hybrid inverter, the system cannot run.\n3. If the battery has been completely discharged, please strictly follow the User Manual of the battery to charge the battery.\n4. The wiring, installation and commissioning work should be carried out by professionals.\n5."
+  },
+  {
+    "chunk_id": "p4_c4",
+    "page_num": 4,
+    "text": ", installation and commissioning work should be carried out by professionals.\n5. During the installation, insulated tools and personal protective equipment should be used to ensure personal safety. To touch\nthe electronic components of the inverter, please wear anti-static gloves, anti-static wrist strap or anti-static clothing so as to protect\nthe inverter against electrostatic discharge.\n6. All electrical connections must comply with the"
+  },
+  {
+    "chunk_id": "p4_c5",
+    "page_num": 4,
+    "text": "inst electrostatic discharge.\n6. All electrical connections must comply with the safety regulations of the local power provider.\n7. For system maintenance service, please contact our local authorized service personnel or our after-sales personnel."
+  },
+  {
+    "chunk_id": "p5_c1",
+    "page_num": 5,
+    "text": "Single-phase Hybrid Solar Inverter Product Introduction\n5\n8. The hybrid inverter system should be connected to the power grid only after getting permission.\n9. Turn off the PV switch before installing a solar PV panel during the sunny daytime, or there could be a serious risk of electric\nshock.\n10. Do not connect a PV string to more than one inverter, as this could cause damage to the inverters."
+  },
+  {
+    "chunk_id": "p6_c1",
+    "page_num": 6,
+    "text": "Single-phase Hybrid Solar Inverter Product Introduction\n6\n3.4 Schematic Diagram of the Basic System\nAs shown in the above diagram, a complete hybrid inverter system in XD series consists mainly of the solar PV panels, hybrid\ninverter, battery and power grid.\nNote: The battery is an integral part of the hybrid inverter system. Please keep the installation environment well-ventilated and\ntake necessary measures to control the ambient temperature,"
+  },
+  {
+    "chunk_id": "p6_c2",
+    "page_num": 6,
+    "text": "well-ventilated and\ntake necessary measures to control the ambient temperature, so as to prevent the risk of explosion caused by high temperature.\nBattery characteristics: Ingress protection: ≥IP65; pollution degree: PD2; indoor temperature: 0℃~40℃; RH: 5%~85%\n3.5 Product Features\n1. Intelligent management system and multiple working modes, meeting different customer needs.\n2. Allowing you to set the priority of grid connection, battery type"
+  },
+  {
+    "chunk_id": "p6_c3",
+    "page_num": 6,
+    "text": "omer needs.\n2. Allowing you to set the priority of grid connection, battery type and other inverter information on the LCD screen.\n3. Dual MPPT with high current input, compatible with 500W+ components, offering flexible configuration.\n4. All-in-one design, providing backup power and peak-shaving function.\n5. With a battery safety management system, supporting remote upgrade of BMS system.\n6. Supporting anti-reflux prevention.\n7. Supporting"
+  },
+  {
+    "chunk_id": "p6_c4",
+    "page_num": 6,
+    "text": "emote upgrade of BMS system.\n6. Supporting anti-reflux prevention.\n7. Supporting over-temperature / over-current / short-circuit protection, ensuring safe, stable and reliable operation of the system.\n8. Providing a variety of user-friendly communication modules (RS485, GPRS, Wi-Fi), supporting monitoring and remote\noperations through computer, mobile phone or Internet.\n9. Supporting parallel configuration of a maximum of six inverters.\n10. A"
+  },
+  {
+    "chunk_id": "p6_c5",
+    "page_num": 6,
+    "text": "ernet.\n9. Supporting parallel configuration of a maximum of six inverters.\n10. A maximum conversion efficiency of up to 97.5%.\n11. IP66 rating, low weight, small size, easy installation.\nSolar Panels\nWLAN\nGPRS\nCloud Monitoring\nWeb Interface\nMobile Terminal\nPower Grid\nRegular Household Load\nCurrent Transformer\nGenerator\nCritical Load\nBattery"
+  },
+  {
+    "chunk_id": "p7_c1",
+    "page_num": 7,
+    "text": "Single-phase Hybrid Solar Inverter Installation\n7\nChapter 4 Installation\n4.1 Unpacking Inspection\nThe inverter has been fully tested and strictly inspected before delivery, but damage may still occur during transportation. Before\nunpacking, carefully check whether the product information indicated on the carton is consistent with that indicated in the Purchase\nOrder, and whether the product package is in good condition. If any damage is"
+  },
+  {
+    "chunk_id": "p7_c2",
+    "page_num": 7,
+    "text": "se\nOrder, and whether the product package is in good condition. If any damage is detected, contact the carrier or your dealer and provide\nphotos of the damaged area, so as to receive the fastest and best service.\nTo keep the inverter idle for a long time, please place it in the original carton and protect it against moisture and dust.\nAfter taking the inverter out of the carton, please check the following:\n(1) Whether the inverter remains in"
+  },
+  {
+    "chunk_id": "p7_c3",
+    "page_num": 7,
+    "text": "t of the carton, please check the following:\n(1) Whether the inverter remains in good condition;\n(2) Whether you have received the User Manual and all of the connection parts and mounting parts;\n(3) Whether the items you have received are free from damage and shortage;\n(4) Whether the product information indicated in the nameplate on the inverter is consistent with that indicated in the Purchase\nOrder;\n(5) Check with the List of Standard"
+  },
+  {
+    "chunk_id": "p7_c4",
+    "page_num": 7,
+    "text": "t with that indicated in the Purchase\nOrder;\n(5) Check with the List of Standard Deliverables below.\nStandard deliverables for the hybrid inverter:\nFig.4-1 Deliverables for Hybrid Inverter XD7-10KTL\nTable 4-1 List of Deliverables for Hybrid Inverter\nNo.\nName\nQuantity\n1\nInverter\n1\n2\nMounting Bracket\n1\n3\nAC Terminal\n3\n4\nBattery Terminal Protection Cover\n1"
+  },
+  {
+    "chunk_id": "p8_c1",
+    "page_num": 8,
+    "text": "Single-phase Hybrid Solar Inverter Installation\n8\nNo.\nName\nQuantity\n5\nCommunication Board Protection Cover\n1\n6\nDC Connector (pair)\n3\n7\nAccompanying Documents (set)\n1\n8\nM6×50 Stainless-steel Expansion Bolt\n4\n9\nM6×16 Combination Bolts\n4\n10\nM6 Nut\n4\n11\nM6 Flat Washer\n4\n12\nM4 Screws\n1\n13\nOutput CT\n1\n14\nParallel Connection Cable\n1\n15\nGround Terminal\n1\nPlease check the above items carefully, and contact your dealer immediately if you have any"
+  },
+  {
+    "chunk_id": "p8_c2",
+    "page_num": 8,
+    "text": "k the above items carefully, and contact your dealer immediately if you have any questions.\n4.2 Before Installation\n4.2.1 Installation Tools\nTable 4-2 List of Installation Tools\nNo.\nInstallation Tools\nDescription\n1\nMarker\nMark mounting holes\n2\nElectric drill\nDrill holes in the mounting bracket or wall\n3\nHammer\nDrive expansion bolts\n4\nAdjustable wrench\nFix the mounting bracket\n5\nScrewdriver\nFix the inverter and tighten the junction box\n6\nSlotted"
+  },
+  {
+    "chunk_id": "p8_c3",
+    "page_num": 8,
+    "text": "ng bracket\n5\nScrewdriver\nFix the inverter and tighten the junction box\n6\nSlotted screwdriver or Phillips screwdriver\nFor AC wiring use\n7\nMegger\nMeasure the insulation performance and\nresistance to ground\n8\nMultimeter\nTest circuits and measure AC/DC voltage\n9\nElectric soldering iron\nWeld the communication cable\n10\nWire crimper\nCrimp the DC terminal\n11\nHydraulic crimper\nCrimp the AC O-terminal\n4.2.2 Installation Conditions\n(1) The inverter can be"
+  },
+  {
+    "chunk_id": "p8_c4",
+    "page_num": 8,
+    "text": "er\nCrimp the AC O-terminal\n4.2.2 Installation Conditions\n(1) The inverter can be installed in an indoor or outdoor environment.\n(2) During operation of the inverter, the housing and heat sinks will heat up. Do not install the inverter where it can be accessed\neasily.\n(3) Do not install the inverter in an area where flammable or explosive materials are stored.\n(4) Install the inverter in a well-ventilated environment, so as to facilitate heat"
+  },
+  {
+    "chunk_id": "p8_c5",
+    "page_num": 8,
+    "text": "Install the inverter in a well-ventilated environment, so as to facilitate heat dissipation.\n(5) It is recommended to choose an installation position with shade, or build a sunshade."
+  },
+  {
+    "chunk_id": "p9_c1",
+    "page_num": 9,
+    "text": "Single-phase Hybrid Solar Inverter Installation\n9\nFig. 4-2. Sunshade\n(6) The ambient temperature should be between -30℃~60℃.\n(7) Install the inverter away from electronic devices with strong electromagnetic interference.\n(8) The product should be installed on a fixed and solid object surface, such as a wall or metal bracket.\n(9) The installation position must provide reliable grounding for the inverter, and the grounding metal conductor must be"
+  },
+  {
+    "chunk_id": "p9_c2",
+    "page_num": 9,
+    "text": "e reliable grounding for the inverter, and the grounding metal conductor must be made\nof the same material as the reserved grounding metal conductor of the inverter.\n4.3 Space Requirements\n(1) Install the inverter at such a height that allows the operator to observe the LCD indicator lights of the inverter easily.\nFig. 4-3 Best Mounting Height\n(2) Leave adequate space around the inverter to facilitate air circulation and future handling of the"
+  },
+  {
+    "chunk_id": "p9_c3",
+    "page_num": 9,
+    "text": "ace around the inverter to facilitate air circulation and future handling of the inverter. See Fig. 4-4.\nFig. 4-4 Installation Spacing of Inverter"
+  },
+  {
+    "chunk_id": "p10_c1",
+    "page_num": 10,
+    "text": "Single-phase Hybrid Solar Inverter Installation\n10\n(3) To install more than one inverter, please keep a certain distance between the inverters and at the top/bottom of the inverters\n(see Fig. 4-5), so as to facilitate heat dissipation.\nFig. 4-5 Installation Dimension of Side-by-side Inverters\n(4) The mounting surface should be upright (see Fig. 4-6). Install the inverter vertically or at a backward tilt of ≤15° so as to\nfacilitate heat"
+  },
+  {
+    "chunk_id": "p10_c2",
+    "page_num": 10,
+    "text": "l the inverter vertically or at a backward tilt of ≤15° so as to\nfacilitate heat dissipation. Forward tilt, horizontal installation, upside-down installation, backward tilt of >15° and sideways tilt are\nnot allowed.\nFig. 4-6 Installation Location of Inverter\n4.4 Dimension of Mounting Bracket\nFig. 4-7 Dimension of Mounting Bracket"
+  },
+  {
+    "chunk_id": "p11_c1",
+    "page_num": 11,
+    "text": "Single-phase Hybrid Solar Inverter Installation\n11\n4.5 Product Dimension and Weight\nFig. 4-8 Overall Dimension of Inverter\nDimension and net weight of Hybrid Inverter:\nPackaging Dimensions and Gross Weight\nModel No.\nHeight (H)\n(mm)\nWidth (W)\n(mm)\nDepth (D)\n(mm)\nWeight\n(kg)\nPackaging\nMaterial\nXD7-10KTL\n670\n525\n340\n36\nCorrugated\ncardboard box\n4.6 Wall Mounting\nStep 1: Mark the installation positions for the mounting bracket on the wall, ensuring"
+  },
+  {
+    "chunk_id": "p11_c2",
+    "page_num": 11,
+    "text": ": Mark the installation positions for the mounting bracket on the wall, ensuring the correct orientation.\nStep 2: Drill holes with an impact drill and install expansion bolts. Use M6×50 stainless steel expansion bolts.\nModel No.\nHeight (H)\n(mm)\nWidth (W)\n(mm)\nDepth (D)\n(mm)\nNet Weight\n(kg)\nXD7-10KTL\n534\n440\n245\n31"
+  },
+  {
+    "chunk_id": "p12_c1",
+    "page_num": 12,
+    "text": "Single-phase Hybrid Solar Inverter Installation\n12\nStep 3: Secure the mounting bracket with a torque of 5N•m.\n4.7 Installation of Inverter\nStep 1: Take the inverter out of the carton.\nStep 2: If the installation position is high, you can lift up the inverter to install it to the mounting bracket. Use a hoisting device to\nlift the inverter off the ground by 100 mm, then pause and check the fastening of the lifting ring and ropes. After confirming"
+  },
+  {
+    "chunk_id": "p12_c2",
+    "page_num": 12,
+    "text": "en pause and check the fastening of the lifting ring and ropes. After confirming the inverter\nis fastened reliably, continue to lift it to its destination.\nStep 3: Align the inverter's latch with the wall-mounting bracket and slide it down to secure the device. Ensure the radiator grooves\nare well-fitted with the mounting bracket. Secure with M4 screws on the side with a torque of 1.2 N•m."
+  },
+  {
+    "chunk_id": "p13_c1",
+    "page_num": 13,
+    "text": "Single-phase Hybrid Solar Inverter Commissioning\n13\nChapter 5 Electrical Connection\n5.1 Electrical Connection Overview\nThis product supports the following power grid systems.\nNote: if the power grid system contains a N wire, the neutral to ground voltage should be lower than 10V.\nNOTE\n The connection modes of the N wire and PE wire at the GRID port and EPS port of the inverter may vary in\ndifferent regions. Please consult your local regulatory"
+  },
+  {
+    "chunk_id": "p13_c2",
+    "page_num": 13,
+    "text": "the inverter may vary in\ndifferent regions. Please consult your local regulatory requirements.\n The GRID port and EPS AC port of the inverter have built-in relays. When the inverter works in off-grid state,\nthe built-in GRID relay will be open; when the inverter works in on-grid state, the built-in GRID relay will be\nclosed.\n When the inverter is powered on, the EPS AC port will be charged; if you need to perform maintenance of the\nEPS load,"
+  },
+  {
+    "chunk_id": "p13_c3",
+    "page_num": 13,
+    "text": "EPS AC port will be charged; if you need to perform maintenance of the\nEPS load, POWER OFF THE INVERTER FIRST in order to avoid electric shock.\nNOTE\nThe following wiring method is applicable for Australia, New Zealand and South Africa.\nBACK-UP\nLOAD\nLoad\nBMS\nRCD\nGRID\nRCD\nE-BAR\nL\nN\nPE\nL\nN\nPE\nL\nN\nPE\nL\nN\nPE\nL\nN\nPE\nSmart\nMeter\nMeter\nEPS\nON-GRID\nHybrid Inverter\nDistribution Box\nE-BAR\nPV\nBattery\nDiesel\ngenerator\nInverter\nInverter\nInverter\nInverter"
+  },
+  {
+    "chunk_id": "p14_c1",
+    "page_num": 14,
+    "text": "Single-phase Hybrid Solar Inverter Commissioning\n14\nNote\n Make sure the BACK-UP grounding wire is properly connected and secured; otherwise, the BACK-UP function\nmay fail in the case of power grid failure.\n The following wiring method is applicable for regions other than Australia, New Zealand and South Africa.\nBACK-UP\nLOAD\nLoad\nBMS\nRCD\nGRID\nRCD\nE-BAR\nL\nN\nPE\nL\nN\nPE\nL\nN\nPE\nL\nN\nPE\nL\nN\nPE\nSmart\nMeter\nMeter\nEPS\nON-GRID\nHybrid Inverter\nDistribution"
+  },
+  {
+    "chunk_id": "p14_c2",
+    "page_num": 14,
+    "text": "L\nN\nPE\nL\nN\nPE\nL\nN\nPE\nSmart\nMeter\nMeter\nEPS\nON-GRID\nHybrid Inverter\nDistribution Box\nE-BAR\nPV\nBattery\nDiesel\ngenerator\nN\nPE\nSpecial Note for Germany: In off-grid mode, the internal relay will connect the off-grid side wire to the ground\nwire within 100ms. In on-grid mode, the internal relay will disconnect.\nIn regions outside Germany, this internal relay will remain disconnected."
+  },
+  {
+    "chunk_id": "p15_c1",
+    "page_num": 15,
+    "text": "Single-phase Hybrid Solar Inverter Commissioning\n15\n5.2 PV Wiring\nMC4 connectors are provided at DC input side of the hybrid inverter. Below are the connection steps:\n1. Turn off the DC switch.\n2. Connect the positive terminal and negative terminal of the PV module respectively to the PV+ port and PV- port of the hybrid\ninverter. Make sure the actual input voltage and current fall within the allowable range.\n● Maximum allowable PV input voltage:"
+  },
+  {
+    "chunk_id": "p15_c2",
+    "page_num": 15,
+    "text": "d current fall within the allowable range.\n● Maximum allowable PV input voltage: 600V (Please consider changes in the voltage at the minimum temperature).\n● PV1 maximum input current: 20A\n● PV2 maximum input current: 20A\n● PV3 maximum input current: 20A\nNote: It is recommended to use a specialized PV cable ≥4mm² (11AWG).\n5.3 AC Wiring\nThe output of the single-phase hybrid inverter includes grid output (red), EPS output (black), and GEN output"
+  },
+  {
+    "chunk_id": "p15_c3",
+    "page_num": 15,
+    "text": "e hybrid inverter includes grid output (red), EPS output (black), and GEN output (blue). The\nconnections are made similarly, distinguished by different colors. The electrical connection steps for the hybrid inverter are as follows:\nStep 1: Unscrew the AC terminal, and then use an appropriate tool to remove it as shown below.\nStep 2: Pass the cable through the rubber nut, sealing ring and threaded sleeve in turn. Connect the cable to the"
+  },
+  {
+    "chunk_id": "p15_c4",
+    "page_num": 15,
+    "text": "e rubber nut, sealing ring and threaded sleeve in turn. Connect the cable to the corresponding\nterminal based on the polarity mark, and then tighten the threaded sleeve onto the AC terminal as shown below:\nStep 3: Connect the prepared AC terminal to the EPS, GRID, or GEN ports on the hybrid inverter, as shown in the figure."
+  },
+  {
+    "chunk_id": "p16_c1",
+    "page_num": 16,
+    "text": "Single-phase Hybrid Solar Inverter Commissioning\n16\nNote: 1. If you use the grid connection function only, connect the power grid to the GRID port of the inverter.\n2. Do not directly connect the GRID port to the EPS port or the generator port, as this could cause damage to the inverter.\n3. Do not connect the EPS port to the grid or generator, as this could cause damage to the inverter.\n4. The wire gauge for the power connections to the GRID,"
+  },
+  {
+    "chunk_id": "p16_c2",
+    "page_num": 16,
+    "text": "damage to the inverter.\n4. The wire gauge for the power connections to the GRID, EPS, and generator ports should be ≥8.4 mm² (8AWG).\n5.4 BAT Wiring\nInstall the battery cable in the following steps:\n1. Unscrew the rubber nut on the waterproof cover of the hybrid inverter;\n2. Pass the cable through the rubber nut, sealing ring, threaded sleeve and waterproof cover in turn;\n3. Crimp the battery cable (supplied in the original package) to the"
+  },
+  {
+    "chunk_id": "p16_c3",
+    "page_num": 16,
+    "text": "er in turn;\n3. Crimp the battery cable (supplied in the original package) to the corresponding O-terminal,\n4. and then connect the positive (negative) terminal of the battery to the positive (negative) battery terminal of the inverter.\nNote: 1. It is recommended to equip a DC switch between the battery and the inverter.\n2. The recommended length of the power cable between the battery and the energy storage unit should be ≤1.5 m, with\na wire"
+  },
+  {
+    "chunk_id": "p16_c4",
+    "page_num": 16,
+    "text": "le between the battery and the energy storage unit should be ≤1.5 m, with\na wire gauge ≥32 mm² (2AWG).\nCable\nSealing ring\nCopper terminal\nWaterproof cover\nPressure nut"
+  },
+  {
+    "chunk_id": "p17_c1",
+    "page_num": 17,
+    "text": "Single-phase Hybrid Solar Inverter Commissioning\n17\n5.5 Communication Connection\n5.5.1 Connection of Lithium Battery\nTo use a lithium battery, you need to connect the BMS system of the lithium battery in the following steps:\n1. Unscrew the rubber nut on the waterproof cover of the hybrid inverter;\n2. Pass the LAN cable through the rubber nut, sealing ring, threaded sleeve and waterproof cover in turn;\n3. Connect the RJ45 terminal of the LAN"
+  },
+  {
+    "chunk_id": "p17_c2",
+    "page_num": 17,
+    "text": "ded sleeve and waterproof cover in turn;\n3. Connect the RJ45 terminal of the LAN cable to the BMS/NTC port of the hybrid inverter;\n4. Lock the waterproof cover with screws;\n5. Screw the rubber nut reliably onto the waterproof cover.\nDefinition of RJ45 interface:\nBMS\nPin 1\nBAT-TEMP\nPin 2\n\\\nPin 3\nGND.S\nPin 4\nCAN-H\nPin 5\nCAN-L\nPin 6\n\\\nPin 7\nGND.S\nPin 8\nWAKE-UP\nNote: to use a lead-acid battery, you can jump directly to Section 5.5.2 without"
+  },
+  {
+    "chunk_id": "p17_c3",
+    "page_num": 17,
+    "text": "Note: to use a lead-acid battery, you can jump directly to Section 5.5.2 without connecting the BMS Communication cable.\n5.5.2 Connection of Temperature Sensor\nTo use a lead-acid battery, you need to connect a temperature sensor to monitor the surface temperature of the battery. Connect\nthe temperature sensor in the following steps:\n1. Unscrew the rubber nut on the waterproof cover of the hybrid inverter;\n2. Pass the NTC cable through the rubber"
+  },
+  {
+    "chunk_id": "p17_c4",
+    "page_num": 17,
+    "text": "aterproof cover of the hybrid inverter;\n2. Pass the NTC cable through the rubber nut, sealing ring, threaded sleeve and waterproof cover in turn;\n3. Connect the RJ45 terminal of the NTC cable to the BMS/NTC port of the hybrid inverter;\n4. Lock the waterproof cover with screws;\n5. Screw the rubber nut reliably onto the waterproof cover."
+  },
+  {
+    "chunk_id": "p18_c1",
+    "page_num": 18,
+    "text": "Single-phase Hybrid Solar Inverter Commissioning\n18\nNote: The probe of the temperature sensor used to monitor the ambient temperature of the lead-acid battery should be shorter\nthan 1.5 m; if you use lithium battery instead, there is no need to install a temperature sensor.\n5.6 CT Connection\nThe current transformer (CT) used on the inverter can help monitor the energy use of the domestic consumer. Below are the CT\nconnection steps.\n1. Unscrew"
+  },
+  {
+    "chunk_id": "p18_c2",
+    "page_num": 18,
+    "text": "ergy use of the domestic consumer. Below are the CT\nconnection steps.\n1. Unscrew the rubber nut on the waterproof cover of the hybrid inverter;\n2. Pass the CT cable through the rubber nut, sealing ring, threaded sleeve and waterproof cover in turn;\n3. Connect the RJ45 terminal of the CT cable to the CT port of the hybrid inverter;\n4. Lock the waterproof cover with screws;\n5. Screw the rubber nut reliably onto the waterproof cover.\nCT cable: 5 m"
+  },
+  {
+    "chunk_id": "p18_c3",
+    "page_num": 18,
+    "text": "crews;\n5. Screw the rubber nut reliably onto the waterproof cover.\nCT cable: 5 m in length, RJ45, standard LAN cable (8-pin connector at one end, connecting current transformer at the other\nend). It can be extended by an extension cable to 15m if necessary. See the figure below.\nMake sure the current transformer is installed in the correct direction as shown below."
+  },
+  {
+    "chunk_id": "p19_c1",
+    "page_num": 19,
+    "text": "Single-phase Hybrid Solar Inverter Commissioning\n19\nTurn on the current transformer, and you will see an arrow indicating the direction of the current, as shown above. Pass the L\nwire through the detection hole of the current transformer and then lock the current transformer.\nNote: The direction of the arrow (from K to L) corresponds to the L wire direction from the grid to the inverter. The current\ntransformer should be placed in the"
+  },
+  {
+    "chunk_id": "p19_c2",
+    "page_num": 19,
+    "text": "n from the grid to the inverter. The current\ntransformer should be placed in the distribution box.\nThe communication distance should be less than 30 m.\n5.7 Connection of Smart Meter (Optional)\nEnder user can also monitor domestic power consumption with a smart meter. You can connect the communication cable of the\nsmart meter as described below.\nConnect the smart meter to COM-2 (waterproof RS485 terminal) by plugging and tightening, as shown in"
+  },
+  {
+    "chunk_id": "p19_c3",
+    "page_num": 19,
+    "text": "ter to COM-2 (waterproof RS485 terminal) by plugging and tightening, as shown in the figure below:\nNote: you cannot install the smart meter and CT at the same time, but select either CT or Meter as the sensor mode as described\nin Chapter 7.\nBelow is the connection diagram of CHINT smart meter:"
+  },
+  {
+    "chunk_id": "p20_c1",
+    "page_num": 20,
+    "text": "Single-phase Hybrid Solar Inverter Commissioning\n20\n5.8 Generator Dry Contact Connection\nThe inverter has a dedicated generator interface. When using a generator, connect the dry contact of the generator as follows:\n1. Set the generator to automatic mode.\n2. Connect the generator's dry contact to pins 5 and 7 of the inverter's DRY IO.\n3. Definition of DRY IO interface:\nGenerator\nPin 1\nPin 2\nPin 3\nPin 4\nPin 5\nG-VALUE1\nPin 6\nG-VALUE1\nPin 7"
+  },
+  {
+    "chunk_id": "p20_c2",
+    "page_num": 20,
+    "text": "interface:\nGenerator\nPin 1\nPin 2\nPin 3\nPin 4\nPin 5\nG-VALUE1\nPin 6\nG-VALUE1\nPin 7\nG-VALUE2\nPin 8\nG-VALUE2\n5.9 Connection of Grounding Wire\nThe hybrid inverter should be grounded reliably. The grounding wire should be ≥10mm². The grounding point (GND) is shown\nbelow."
+  },
+  {
+    "chunk_id": "p21_c1",
+    "page_num": 21,
+    "text": "Single-phase Hybrid Solar Inverter Commissioning\n21\n5.10 Parallel Connection Wiring\nMaster-Slave Setting:\nSetting Info\n10.Auti-Reflux Setting\n11.Set Parallel Role\nPress the OK key.\nSet Parallel Role\nRole:\n1 Phase Master\nOK\nSet Parallel Role\nRole:\n1 Phase Master\nOK\nPress the Up or\nDown key to select\nmaster and slave\nmode.\nSet Parallel Role\nRole:\n2 Slave\nOK\nPress the OK key.\nPress the OK key.\nSet Parallel Role\nRole:\n2 Slave\nOK\nPress the OK key."
+  },
+  {
+    "chunk_id": "p21_c2",
+    "page_num": 21,
+    "text": "e OK key.\nPress the OK key.\nSet Parallel Role\nRole:\n2 Slave\nOK\nPress the OK key.\nSet Parallel Role\nRole:\n2 Slave\nSetting\nWait for 3 seconds.\nSet Parallel Role\nRole:\n2 Slave\nSetting Ok!/Fail!"
+  },
+  {
+    "chunk_id": "p22_c1",
+    "page_num": 22,
+    "text": "Single-phase Hybrid Solar Inverter Commissioning\n22\nChapter 6 Commissioning\n6.1 Startup\nStep 1: Close the AC circuit breaker of the inverter at GRID side.\nStep 2: Close the DC circuit breaker of the inverter at BAT side.\nStep 3: Close the AC circuit breaker of the inverter at EPS side.\nStep 4: Turn on the PV switch of the inverter.\nNote: The system will work in On Grid state upon normal connections at PV side, GRID side and BAT side.\nThe green"
+  },
+  {
+    "chunk_id": "p22_c2",
+    "page_num": 22,
+    "text": "Grid state upon normal connections at PV side, GRID side and BAT side.\nThe green LED will remain on, and the message “State: On Grid” will appear on the screen of the hybrid inverter.\n6.2 Shutdown\nTo stop the operation of the hybrid inverter, please disconnect all energy sources to enter automatic shutdown.\nStep 1: Turn off the PV switch.\nStep 2: Turn off the BAT switch.\nStep 3: Disconnect the power grid.\nBoth the LED light and LCD screen will"
+  },
+  {
+    "chunk_id": "p22_c3",
+    "page_num": 22,
+    "text": "witch.\nStep 3: Disconnect the power grid.\nBoth the LED light and LCD screen will be turned off.\nNote: At the end of the above steps, please wait at least 5 minutes before proceeding to other operations."
+  },
+  {
+    "chunk_id": "p23_c1",
+    "page_num": 23,
+    "text": "Single-phase Hybrid Solar Inverter Parameter Settings\n23\nChapter 7 Parameter Settings\nOn the LCD screen, you can check the current state of the system, energy flow diagram, operation information and fault\ninformation, or set the language, priority of charging and discharging and system time. The main screen shows the energy flow diagram\nby default.\nBelow are the possible states of the inverter:\n1. Initializing: In standby mode when no fault is"
+  },
+  {
+    "chunk_id": "p23_c2",
+    "page_num": 23,
+    "text": "ssible states of the inverter:\n1. Initializing: In standby mode when no fault is detected, the inverter gets into waiting state for some reason.\n2. Waiting: The inverter enters self-test. If no fault is detected, the system will enter standby mode or normal working mode.\n3. On Grid: The inverter is working in on-grid state.\n4. Fault: In case of a fault, the inverter will stop working and get into protected mode.\n5. Programming: The inverter is"
+  },
+  {
+    "chunk_id": "p23_c3",
+    "page_num": 23,
+    "text": "r will stop working and get into protected mode.\n5. Programming: The inverter is currently programming.\n6. Off Grid: The inverter is working in off-grid state.\n7.1 Menu Information\nOn the main screen, press the OK, ESC, Up or Down key to go to the Menu Info page. The Menu Info page is shown below.\nOn the Menu Info page, press the Up or Down key to select a menu item. The page of each menu item is shown below."
+  },
+  {
+    "chunk_id": "p24_c1",
+    "page_num": 24,
+    "text": "Single-phase Hybrid Solar Inverter Parameter Settings\n24\n7.1.1 PV Input Information\nHere you can check the PV input voltage, current and power.\nPress the Enter key to\ngo to the PV Info\npage.\nPress the ESC key to\nexit the PV Info page.\n7.1.2 AC Output Information\nHere you can check the AC voltage, frequency and current as well as the meter power.\nPress the Enter key to\ngo to the AC Output\nInfo page.\nPress the ESC key to\nexit the AC Output Info"
+  },
+  {
+    "chunk_id": "p24_c2",
+    "page_num": 24,
+    "text": "y to\ngo to the AC Output\nInfo page.\nPress the ESC key to\nexit the AC Output Info\npage.\n7.1.3 Battery Information\nHere you can check the battery type, voltage, current and power as well as the battery SOC.\nPress the Enter key to\ngo to the Battery Info\npage.\nPress the ESC key to\nexit the Battery Info\npage.\n7.1.4 EPS Output Information\nHere you can check the EPS voltage, frequency, current and power as well as the load power.\nPress the Enter key to"
+  },
+  {
+    "chunk_id": "p24_c3",
+    "page_num": 24,
+    "text": ", frequency, current and power as well as the load power.\nPress the Enter key to\ngo to the EPS Output\nInfo page.\nPress the ESC key to\nexit the EPS Output\nInfo page."
+  },
+  {
+    "chunk_id": "p25_c1",
+    "page_num": 25,
+    "text": "Single-phase Hybrid Solar Inverter Parameter Settings\n25\n7.1.5 Basic Information\nHere you can check the date & time, rated power, serial number, communication address and firmware version.\nPress the Enter key to\ngo to the Basic Info\npage.\nPress the ESC key to\nexit the Basic Info\npage.\nBasic Info\nDate & Time : 24/08/23 11:40\nRate Power : 10000W\nModel: 00F0-0980-0030-0064\nSN: F00123456790\nCOM Addr: 1\nFW: 510-012-109-1102\n7.1.6 Energy Information"
+  },
+  {
+    "chunk_id": "p25_c2",
+    "page_num": 25,
+    "text": "-0064\nSN: F00123456790\nCOM Addr: 1\nFW: 510-012-109-1102\n7.1.6 Energy Information\nHere you can check daily and total energy generated by inverter, as well as daily battery charging/discharging energy and total\nbattery charging/discharging energy.\nPress the Enter key to\ngo to the Energy Info\npage.\nPress the ESC key to\nexit the Energy Info\npage.\n7.1.7 Fault Information\nHere you can check the total number of fault logs as well as the fault code,"
+  },
+  {
+    "chunk_id": "p25_c3",
+    "page_num": 25,
+    "text": "ion\nHere you can check the total number of fault logs as well as the fault code, date and time of each fault.\nPress the Enter key to\ngo to the Fault Info\npage.\nPress the ESC key to\nexit the Fault Info\npage.\nFault Info\n1: F31-08\n2: F09-08\n3: F31-08\nDATE:24/08/23 16:01:23\n4: F31-08\nDATE:24/08/23 16:01:23\nDATE:24/07/23 16:01:23\nDATE:24/08/23 16:01:23\nTotal Log Num 12\n7.1.8 Setup Information\nTo access the Setting Info page, you need to enter the"
+  },
+  {
+    "chunk_id": "p25_c4",
+    "page_num": 25,
+    "text": "2\n7.1.8 Setup Information\nTo access the Setting Info page, you need to enter the password. On the Menu Info page, select \"Setting Info\" to go to the Input\nPassword page.\nPress the Enter key to\ngo to the Password\nInfo page."
+  },
+  {
+    "chunk_id": "p26_c1",
+    "page_num": 26,
+    "text": "Single-phase Hybrid Solar Inverter Parameter Settings\n26\nPress the ESC key to\nexit the Password\nInfo page.\nEnter the password in the following steps.\nPress the Up or Down\nkey to increase or\nreduce the number.\nPress the OK key.\nPress the Up or Down\nkey to increase or\nreduce the number.\nPress the OK key.\nPress the Up or Down\nkey to increase or\nreduce the number.\nPress the OK key.\nPress the Up or Down\nkey to increase or\nreduce the number.\nWait for"
+  },
+  {
+    "chunk_id": "p26_c2",
+    "page_num": 26,
+    "text": "the OK key.\nPress the Up or Down\nkey to increase or\nreduce the number.\nWait for 3 seconds.\n7.2 \"Setting Info\" Page\nOn the Setting Info page, you can set such parameters as the date & time, COM address, language, country, and priority. Some\nparameters can only be set when the inverter is in standby mode, during which the screen panel's green and yellow lights will not stay\non. The Setting Info page is shown below."
+  },
+  {
+    "chunk_id": "p27_c1",
+    "page_num": 27,
+    "text": "Single-phase Hybrid Solar Inverter Parameter Settings\n27\n7.2.1 Date & Time Setting\nPress the OK key.\nPress the Up or Down\nkey to increase or\nreduce the number.\nPress the OK key.\nPress the Up or Down\nkey to increase or\nreduce the number.\nPress the OK key.\nPress the Up or Down\nkey to increase or\nreduce the number.\nPress the OK key.\nPress the Up or Down\nkey to increase or\nreduce the number.\nPress the OK key."
+  },
+  {
+    "chunk_id": "p28_c1",
+    "page_num": 28,
+    "text": "Single-phase Hybrid Solar Inverter Parameter Settings\n28\nPress the Up or Down\nkey to increase or\nreduce the number.\nPress the OK key.\nPress the Up or Down\nkey\nto\nincrease\nor\nreduce the number.\nPress the OK key.\nPress the OK key.\nWait for 3 seconds.\n7.2.2 COM Address Setting\nPress the OK key.\nPress the Up or Down\nkey\nto\nincrease\nor\nreduce the number.\nPress the OK key."
+  },
+  {
+    "chunk_id": "p29_c1",
+    "page_num": 29,
+    "text": "Single-phase Hybrid Solar Inverter Parameter Settings\n29\nPress the Up or Down\nkey\nto\nincrease\nor\nreduce the number.\nPress the OK key.\nPress the Up or Down\nkey\nto\nincrease\nor\nreduce the number.\nPress the OK key.\nPress the OK key.\nWait for 3 seconds.\n7.2.3 Language Setting\nPress the OK key.\nPress the OK key.\nWait for 3 seconds."
+  },
+  {
+    "chunk_id": "p30_c1",
+    "page_num": 30,
+    "text": "Single-phase Hybrid Solar Inverter Parameter Settings\n30\n7.2.4 Meter Settings\nOn the BAT & Meter Setting page, you can select the CT mode or a meter manufacturer. See the following steps.\nPress the OK key.\nPress the Up or Down\nkey to select the CT\nmode\nor\na\nmeter\nmanufacturer.\nPress the OK key.\nPress the OK key.\nPress the OK key.\n7.2.5 BAT Setting\nThe parameters displayed on the BAT & Meter Setting page depend on the battery manufacturer. For"
+  },
+  {
+    "chunk_id": "p30_c2",
+    "page_num": 30,
+    "text": "isplayed on the BAT & Meter Setting page depend on the battery manufacturer. For lead-acid batteries, the"
+  },
+  {
+    "chunk_id": "p31_c1",
+    "page_num": 31,
+    "text": "Single-phase Hybrid Solar Inverter Parameter Settings\n31\nadjustable parameters are LV, HV, Charge Curr, and Discharge Curr. For lithium batteries, the adjustable parameters are maximum\ncharge current, maximum discharge current, DOD (Depth of Discharge), and BatWakeUp (Battery Wake-up function, which disables\nautomatically after 5 minutes). You can set the lead-acid battery parameters in the following steps.\nPress the OK key.\nBat & Meter Setting:"
+  },
+  {
+    "chunk_id": "p31_c2",
+    "page_num": 31,
+    "text": "attery parameters in the following steps.\nPress the OK key.\nBat & Meter Setting:\nOK\nSensor:\nBAT Type: Lead-Acid\nLV: 59V\nHV: 61V\nCharge Curr: 47A\nCT\nDisCharge Curr: 48A\nBat & Meter Setting:\nOK\nSensor:\nBAT Type: Lead-Acid\nLV: 59V\nHV: 61V\nCharge Curr: 47A\nCT\nDisCharge Curr: 48A\nPress the Up or Down\nkey to select “Lead-\nAcid” or a lithium\nbattery manufacturer.\nBat & Meter Setting:\nOK\nSensor:\nBAT Type: ATL\nLV: 59V\nHV: 61V\nCharge Curr: 47A\nCT"
+  },
+  {
+    "chunk_id": "p31_c3",
+    "page_num": 31,
+    "text": "at & Meter Setting:\nOK\nSensor:\nBAT Type: ATL\nLV: 59V\nHV: 61V\nCharge Curr: 47A\nCT\nDisCharge Curr: 48A\nPress the OK key.\nBat & Meter Setting:\nOK\nSensor:\nBAT Type: ATL\nLV: 58V\nHV: 61V\nCharge Curr: 47A\nCT\nDisCharge Curr: 48A\nPress the Up or Down\nkey to increase or\ndecrease the\nminimum discharge\nvoltage (LV).\nBat & Meter Setting:\nOK\nSensor:\nBAT Type: ATL\nLV: 59V\nHV: 61V\nCharge Curr: 47A\nCT\nDisCharge Curr: 48A\nPress the OK key.\nBat & Meter Setting:\nOK"
+  },
+  {
+    "chunk_id": "p31_c4",
+    "page_num": 31,
+    "text": "harge Curr: 47A\nCT\nDisCharge Curr: 48A\nPress the OK key.\nBat & Meter Setting:\nOK\nSensor:\nBAT Type: ATL\nLV: 59V\nHV: 60V\nCharge Curr: 47A\nCT\nDisCharge Curr: 48A\nPress the Up or Down\nkey to increase or\ndecrease\nthe\nmaximum\ncharge\nvoltage (HV).\nBat & Meter Setting:\nOK\nSensor:\nBAT Type: ATL\nLV: 59V\nHV: 61V\nCharge Curr: 47A\nCT\nDisCharge Curr: 48A\nPress the OK key.\nBat & Meter Setting:\nOK\nSensor:\nBAT Type: ATL\nLV: 59V\nHV: 61V\nCharge Curr: 47A\nCT"
+  },
+  {
+    "chunk_id": "p31_c5",
+    "page_num": 31,
+    "text": "at & Meter Setting:\nOK\nSensor:\nBAT Type: ATL\nLV: 59V\nHV: 61V\nCharge Curr: 47A\nCT\nDisCharge Curr: 48A\nPress the Up or Down\nkey to increase or\ndecrease the charge\ncurrent\nvalue.\nThe\ndischarge\ncurrent\nsetting follows the\nsame procedure and is\nnot further explained.\nBat & Meter Setting:\nOK\nSensor:\nBAT Type: ATL\nLV: 59V\nHV: 61V\nCharge Curr: 48A\nCT\nDisCharge Curr: 48A\nPress the OK key."
+  },
+  {
+    "chunk_id": "p32_c1",
+    "page_num": 32,
+    "text": "Single-phase Hybrid Solar Inverter Parameter Settings\n32\nBat & Meter Setting:\nOK\nSensor:\nBAT Type: ATL\nLV: 59V\nHV: 61V\nCharge Curr: 48A\nCT\nDisCharge Curr: 48A\nPress the OK key.\nBat & Meter Setting:\nSetting...\nSensor:\nBAT Type: ATL\nLV: 59V\nHV: 61V\nCharge Curr: 48A\nCT\nDisCharge Curr: 48A\nBat & Meter Setting:\nSetting OK!\nSensor:\nBAT Type: ATL\nLV: 59V\nHV: 61V\nCharge Curr: 48A\nCT\nDisCharge Curr: 48A\nYou can set the lithium battery parameters in the"
+  },
+  {
+    "chunk_id": "p32_c2",
+    "page_num": 32,
+    "text": "rr: 48A\nCT\nDisCharge Curr: 48A\nYou can set the lithium battery parameters in the following steps.\nPress the OK key.\nBat & Meter Setting\nOK\nSensor: CT\nBAT Type: ATL\nOK\nCharge Curr: 60A\nDischarge Curr: 60A\nDOD: 90%\nBatWakeUp: Disable\nPress the OK key.\nBat & Meter Setting\nOK\nSensor: CT\nBAT Type: ATL\nOK\nCharge Curr: 60A\nDischarge Curr: 60A\nDOD: 90%\nBatWakeUp: Disable\nPress the Up or Down\nkey to select a lithium\nbattery manufacturer.\nBat & Meter"
+  },
+  {
+    "chunk_id": "p32_c3",
+    "page_num": 32,
+    "text": "e\nPress the Up or Down\nkey to select a lithium\nbattery manufacturer.\nBat & Meter Setting\nOK\nSensor: CT\nBAT Type: VestWoods\nOK\nCharge Curr: 60A\nDischarge Curr: 60A\nDOD: 90%\nBatWakeUp: Disable\nPress the OK key.\nBat & Meter Setting\nOK\nSensor: CT\nBAT Type: VestWoods\nOK\nCharge Curr: 60A\nDischarge Curr: 60A\nDOD: 90%\nBatWakeUp: Disable\nPress the Up or Down\nkey to increase or\nreduce the maximum\ncharge current value.\nBat & Meter Setting\nOK\nSensor: CT\nBAT"
+  },
+  {
+    "chunk_id": "p32_c4",
+    "page_num": 32,
+    "text": "r\nreduce the maximum\ncharge current value.\nBat & Meter Setting\nOK\nSensor: CT\nBAT Type: VestWoods\nOK\nCharge Curr: 61A\nDischarge Curr: 60A\nDOD: 90%\nBatWakeUp: Disable\nBat & Meter Setting\nOK\nSensor: CT\nBAT Type: VestWoods\nOK\nCharge Curr: 61A\nDischarge Curr: 60A\nDOD: 90%\nBatWakeUp: Disable\nPress the Up or Down\nkey to increase or\ndecrease\nthe\nmaximum\ndischarge\ncurrent\nvalue.\nThe\nDOD and BatWakeUp\nsettings follow the\nsame procedure and is\nBat & Meter"
+  },
+  {
+    "chunk_id": "p32_c5",
+    "page_num": 32,
+    "text": "lue.\nThe\nDOD and BatWakeUp\nsettings follow the\nsame procedure and is\nBat & Meter Setting\nOK\nSensor: CT\nBAT Type: VestWoods\nOK\nCharge Curr: 61A\nDischarge Curr: 61A\nDOD: 90%\nBatWakeUp: Disable"
+  },
+  {
+    "chunk_id": "p33_c1",
+    "page_num": 33,
+    "text": "Single-phase Hybrid Solar Inverter Parameter Settings\n33\nnot further explained.\nPress the OK key.\nBat & Meter Setting\nOK\nSensor: CT\nBAT Type: VestWoods\nOK\nCharge Curr: 61A\nDOD: 90%\nDischarge Curr: 61A\nBatWakeUp: Disable\nPress the OK key.\nBat & Meter Setting\nOK\nSensor: CT\nBAT Type: VestWoods\nSetting\nCharge Curr: 61A\nDOD: 90%\nDischarge Curr: 61A\nBatWakeUp: Disable\nWait for 3 seconds.\nBat & Meter Setting\nOK\nSensor: CT\nBAT Type: VestWoods\nSetting"
+  },
+  {
+    "chunk_id": "p33_c2",
+    "page_num": 33,
+    "text": "ait for 3 seconds.\nBat & Meter Setting\nOK\nSensor: CT\nBAT Type: VestWoods\nSetting OK!\nCharge Curr: 61A\nDOD: 90%\nDischarge Curr: 61A\nBatWakeUp: Disable\n7.2.6 Country Setting\nPress the OK key.\nPress the Up or Down\nkey\nto\nselect\nthe\ncountry\nassociated\nwith the applicable\nsafety standards.\nPress the OK key.\nWait for 3 seconds."
+  },
+  {
+    "chunk_id": "p34_c1",
+    "page_num": 34,
+    "text": "Single-phase Hybrid Solar Inverter Parameter Settings\n34\n7.2.7 EPS Setting\nPress the OK key.\nDisable the off-grid mode in the following steps.\nPress the Up or Down\nkey to select \"Enable\"\nor \"Disable\".\nPress the OK key.\nPress the OK key.\nWait for 3 seconds.\nEnable the off-grid mode and set the EPS voltage and frequency in the following steps."
+  },
+  {
+    "chunk_id": "p35_c1",
+    "page_num": 35,
+    "text": "Single-phase Hybrid Solar Inverter Parameter Settings\n35\nPress the Up or Down\nkey to select \"Enable\"\nor \"Disable\".\nPress the OK key.\nPress the Up or Down\nkey to increase or\nreduce\nthe\nEPS\nvoltage value.\nPress the OK key.\nPress the Up or Down\nkey to increase or\nreduce\nthe\nEPS\nfrequency value.\nPress the OK key.\nPress the OK key.\nPress the OK key.\n7.2.8 Priority Setting\nPriority setting includes Bat First mode and Grid First mode.\nPress the OK key."
+  },
+  {
+    "chunk_id": "p35_c2",
+    "page_num": 35,
+    "text": "Priority setting includes Bat First mode and Grid First mode.\nPress the OK key.\nSet the Bat First mode in the following steps."
+  },
+  {
+    "chunk_id": "p36_c1",
+    "page_num": 36,
+    "text": "Single-phase Hybrid Solar Inverter Parameter Settings\n36\nPress the OK key.\nPress the Up or Down\nkey\nto\nenable\nor\ndisable the AC Charge\nfunction.\nPress the OK key.\nPress the Up or Down\nkey to select a time\ninterval.\nPress the OK key.\nPress the Up or Down\nkey\nto\nenable\nor\ndisable the active time\nperiod.\nPress the OK key.\nPress the Up or Down\nkey to increase or\nreduce\nthe\ntime\nduration.\nPress the OK key.\nPress the Up or Down\nkey to increase or"
+  },
+  {
+    "chunk_id": "p36_c2",
+    "page_num": 36,
+    "text": "uce\nthe\ntime\nduration.\nPress the OK key.\nPress the Up or Down\nkey to increase or\nreduce\nthe\nStop\nCharge SOC value.\nPress the OK key."
+  },
+  {
+    "chunk_id": "p37_c1",
+    "page_num": 37,
+    "text": "Single-phase Hybrid Solar Inverter Parameter Settings\n37\nPress the Up or Down\nkey to increase or\nreduce\nthe\nCharge\nPower value.\nPress the OK key.\nPress the OK key.\nWait for 3 seconds.\nSet Grid First mode in the following steps.\nPress the OK key.\nPress the OK key.\nPress the Up or Down\nkey to select a time\ninterval.\nPress the OK key.\nPress the Up or Down\nkey\nto\nenable\nor\ndisable the active time\nperiod.\nPress the OK key."
+  },
+  {
+    "chunk_id": "p38_c1",
+    "page_num": 38,
+    "text": "Single-phase Hybrid Solar Inverter Parameter Settings\n38\nPress the Up or Down\nkey to increase or\nreduce\nthe\ntime\nduration.\nPress the OK key.\nPress the Up or Down\nkey to increase or\nreduce\nthe\nStop\nDischarge SOC value.\nPress the Up or Down\nkey to increase or\nreduce the Discharge\nPower value.\nPress the OK key.\nPress the OK key.\nWait for 3 seconds.\n7.2.9 AutoTest Setting\nThe auto test function will be available only if you have select “Italy” on"
+  },
+  {
+    "chunk_id": "p38_c2",
+    "page_num": 38,
+    "text": "ting\nThe auto test function will be available only if you have select “Italy” on the Country Setting page. If you select any other country,\nthe AutoTest Setting page will indicate “Not Support!”\nPress the OK key."
+  },
+  {
+    "chunk_id": "p39_c1",
+    "page_num": 39,
+    "text": "Single-phase Hybrid Solar Inverter Parameter Settings\n39\nIf \"Italy\" is selected, the AutoTest Setting page is shown below.\nPress the OK key.\nThe Real value will vary with time once you start the auto test.\nPress the OK key.\nWhen an item has been tested, you can see its trigger limit and test result.\nThe information is\nupdated\nautomatically.\nWhen all items have been tested, you can see the auto test results as well as the trigger limits of all"
+  },
+  {
+    "chunk_id": "p39_c2",
+    "page_num": 39,
+    "text": "n tested, you can see the auto test results as well as the trigger limits of all items.\nThe information is\nupdated\nautomatically.\n7.2.10 Restore Factory Setting\nThis function can restore calibration data and configuration parameters to default settings, as well as clear energy data and\nhistorical fault data. Restore factory settings is as follows:\nPress the OK key.\nPress the Up or Down\nkey\nto\nenable\nor\ndisable the reset of\ncalibration data."
+  },
+  {
+    "chunk_id": "p40_c1",
+    "page_num": 40,
+    "text": "Single-phase Hybrid Solar Inverter Parameter Settings\n40\nPress the OK key.\nPress the Up or Down\nkey\nto\nenable\nor\ndisable the clearing of\nenergy data.\nPress the OK key.\nPress the Up or Down\nkey\nto\nenable\nor\ndisable the clearing of\nfault history.\nPress the OK key.\nPress the Up or Down\nkey\nto\nenable\nor\ndisable the reset of\nconfiguration data.\nPress the OK key.\nWait for 10 seconds."
+  },
+  {
+    "chunk_id": "p41_c1",
+    "page_num": 41,
+    "text": "Single-phase Hybrid Solar Inverter Parameter Settings\n41\n7.2.11 Anti-reflux Meter Settings\nThese settings are used to enable/disable the anti-reflux meter, select the meter type, and limit grid power.\nSetting Info\n10.Auti-Reflux Setting\n11.Set Parallel Role\nPress the OK key to go to the\nMeter Setting page.\nPress the Up or Down key to\nenable/disable the meter.\nMeter Setting\nAnti-Reflux:\nDisable\nSensor: CT\nPower Limit 000Kw\nOK\nPress the OK key."
+  },
+  {
+    "chunk_id": "p41_c2",
+    "page_num": 41,
+    "text": "r Setting\nAnti-Reflux:\nDisable\nSensor: CT\nPower Limit 000Kw\nOK\nPress the OK key.\nMeter Setting\nAnti-Reflux:\nDisable\nSensor: CT\nPower Limit 000Kw\nOK\nPress the Up or Down key to\nselect the type and brand of the\nmeter.\nMeter Setting\nAnti-Reflux:\nDisable\nSensor: CHINTT Meter\nPower Limit 000Kw\nOK\nPress the OK key.\nMeter Setting\nAnti-Reflux:\nDisable\nSensor: CT\nPower Limit 000Kw\nOK\nPress the Up and Down keys\nto set limits on the power\npurchased or"
+  },
+  {
+    "chunk_id": "p41_c3",
+    "page_num": 41,
+    "text": "imit 000Kw\nOK\nPress the Up and Down keys\nto set limits on the power\npurchased or sold.\nMeter Setting\nAnti-Reflux:\nDisable\nSensor: CT\nPower Limit 100Kw\nOK\nPress the OK key.\nMeter Setting\nAnti-Reflux:\nDisable\nSensor: CT\nPower Limit 100Kw\nOK\nPress Enter to save the\nsettings.\nMeter Setting\nAnti-Reflux:\nDisable\nSensor: CT\nPower Limit 100Kw\nSetting OK！\n7.2.12 Grid Connection Role Setting\nSetting Info\n10.Auti-Reflux Setting\n11.Set Parallel Role\nPress"
+  },
+  {
+    "chunk_id": "p41_c4",
+    "page_num": 41,
+    "text": "tion Role Setting\nSetting Info\n10.Auti-Reflux Setting\n11.Set Parallel Role\nPress Enter to open the\ninterface.\nPress the Up or Down key to\nset the device as either a\nmaster or a slave unit.\nSet Parallel Role\nRole:\n1 Phase Master\nOK\nPress the OK key.\nSet Parallel Role\nRole:\n2 Slave\nOK\nPress the Enter key to\nconfirm the settings and go\nto the next step.\nSet Parallel Role\nRole:\n2 Slave\nSetting Ok!/Fail!"
+  },
+  {
+    "chunk_id": "p42_c1",
+    "page_num": 42,
+    "text": "Single-phase Hybrid Solar Inverter Parameter Settings\n42\n7.2.13 Generator Function Settings\nThe generator will start operating only when the inverter detects a grid outage and the battery SOC is too low.\nSetting Info\n10.Auti-Reflux Setting\n11.Set Parallel Role\n12.GEN Setting\nPress the OK key to go to the\nGenerator Info page.\nSetting Info\nModel\nInput port\nRated Power\nPower Percent\nStart SOC\nClose SOC\nStart Volt\nClose Volt\nClose\nGEN\n10Kw\n100%\n10%"
+  },
+  {
+    "chunk_id": "p42_c2",
+    "page_num": 42,
+    "text": "Power Percent\nStart SOC\nClose SOC\nStart Volt\nClose Volt\nClose\nGEN\n10Kw\n100%\n10%\n90%\n40V\n60V\nOK\nPress the OK key.\nSetting Info\nModel\nInput port\nRated Power\nPower Percent\nStart SOC\nClose SOC\nStart Volt\nClose Volt\nOpen\nGEN\n10Kw\n100%\n10%\n90%\n40V\n60V\nOK\nPress Up or Down to set the\ngenerator's on/off state. After\nsetting, press OK to confirm.\nSetting Info\nModel\nInput port\nRated Power\nPower Percent\nStart SOC\nClose SOC\nStart Volt\nClose Volt\nOpen\nGEN"
+  },
+  {
+    "chunk_id": "p42_c3",
+    "page_num": 42,
+    "text": "ort\nRated Power\nPower Percent\nStart SOC\nClose SOC\nStart Volt\nClose Volt\nOpen\nGEN\n10Kw\n100%\n10%\n90%\n40V\n60V\nOK\nSetting Info\n10.Auti-Reflux Setting\n11.Set Parallel Role\n12.GEN Setting\nPress the OK key to go to the\nGenerator Settings page.\nSetting Info\nModel\nInput port\nRated Power\nPower Percent\nStart SOC\nClose SOC\nStart Volt\nClose Volt\nOpen\nGEN\n10Kw\n100%\n10%\n90%\n40V\n60V\nOK\nPress the OK key.\nModel\nInput port\nRated Power\nPower Percent\nStart SOC\nClose"
+  },
+  {
+    "chunk_id": "p42_c4",
+    "page_num": 42,
+    "text": "OK\nPress the OK key.\nModel\nInput port\nRated Power\nPower Percent\nStart SOC\nClose SOC\nStart Volt\nClose Volt\nOpen\nGEN\n10Kw\n80%\n10%\n90%\n40V\n60V\nOK\nUse the Up or Down key to\nset the generator's power\npercentage. Press Up to\nincrease, and press Down to\ndecrease. Press OK to\nconfirm.\nSetting Info\nModel\nInput port\nRated Power\nPower Percent\nStart SOC\nClose SOC\nStart Volt\nClose Volt\nOpen\nGEN\n10Kw\n80%\n10%\n90%\n40V\n60V\nOK\nNote: When using a generator, it is"
+  },
+  {
+    "chunk_id": "p42_c5",
+    "page_num": 42,
+    "text": "se Volt\nOpen\nGEN\n10Kw\n80%\n10%\n90%\n40V\n60V\nOK\nNote: When using a generator, it is recommended to use a single-phase generator of at least 16 KW or a\nthree-phase generator of at least 48 KW."
+  },
+  {
+    "chunk_id": "p43_c1",
+    "page_num": 43,
+    "text": "Single-phase Hybrid Solar Inverter System Maintenance\n43\nChapter 8 System Debugging\n8.1 LCD Screen and Keys\n8.1.1 LCD Screen\nFig. 8-1"
+  },
+  {
+    "chunk_id": "p44_c1",
+    "page_num": 44,
+    "text": "Single-phase Hybrid Solar Inverter System Maintenance\n44\nPosition\nDescription\nA\nState\nB\nFault code\nC\nRS485 communication\nD\nCAN communication\nE\nUSB port\nF\nSmart meter\nG\nFault warning\nH\nDate\nI\nTime\nJ\nPV input\nK\nPV power\nL\nHybrid Inverter\nM\nBattery indicator (20% × 5 bars)\nN\nBattery power\nO\nPower Grid\nP\nGrid power\nQ\nCritical load\nR\nLoad power\nS\nEnergy flow arrow\n8.1.2 LEDs, Screen and Keys\nFig. 8-2\nPosition\nDescription"
+  },
+  {
+    "chunk_id": "p45_c1",
+    "page_num": 45,
+    "text": "Single-phase Hybrid Solar Inverter System Maintenance\n45\n1\nGreen LED remaining on: in the on-grid state.\nGreen LED flashing: during the power-on self-test.\nGreen and yellow LED flashing: during the programming process.\n2\nYellow LED remaining on: in the off-grid state.\n3\nRed LED remaining on: in the fault state.\n4\nLCD screen\n5\nReturn key\n6\nOK key\n7\nUp key\n8\nDown key\n8.2 Working Mode\n8.2.1 Basic Operation Mode\nThe basic operation mode includes"
+  },
+  {
+    "chunk_id": "p45_c2",
+    "page_num": 45,
+    "text": "ey\n8.2 Working Mode\n8.2.1 Basic Operation Mode\nThe basic operation mode includes both on-grid and off-grid states.\nOn-grid State\nWhen the hybrid inverter works in on-grid state, you can select a priority mode as needed. On the LCD screen, you can only set\none period for each priority mode; while on the App, you can set up to three periods for each priority mode.\n1. Load First: This is the default priority mode. When the system works in this"
+  },
+  {
+    "chunk_id": "p45_c3",
+    "page_num": 45,
+    "text": "1. Load First: This is the default priority mode. When the system works in this mode, the PV energy will be provided to the load\nfirst. When the PV energy is not sufficient to meet the load need, the battery will begin to supply power. When the PV energy has\nfulfilled the load need, the excess power will be stored in the battery. If no battery is connected or the battery is already full, the excess\npower will be supplied to the grid (if"
+  },
+  {
+    "chunk_id": "p45_c4",
+    "page_num": 45,
+    "text": "r the battery is already full, the excess\npower will be supplied to the grid (if anti-reflux protection is not enabled).\nSolar Panels\nWLAN\nGPRS\nCloud Monitoring\nWeb Interface\nMobile Terminal\nPower Grid\nRegular Household Load\nCurrent Transformer\nCritical Load\nBattery"
+  },
+  {
+    "chunk_id": "p46_c1",
+    "page_num": 46,
+    "text": "Single-phase Hybrid Solar Inverter System Maintenance\n46\n2. Bat First: when the system works in this mode, the battery will be charged first. To charge the battery by AC power, you need\nto enable the AC Charge function and set the time interval and battery SOC. If the AC Charge function is not enabled, the hybrid\ninverter will only charge the battery by PV energy. You can also set the discharge power (maximum discharge percentage of the"
+  },
+  {
+    "chunk_id": "p46_c2",
+    "page_num": 46,
+    "text": "nergy. You can also set the discharge power (maximum discharge percentage of the battery).\nIn Bat First mode, the actual discharge energy of the battery will not exceed the set percentage.\n3. Grid First: When the system works in this mode, the PV energy will be supplied to the grid first. Users can export energy to the\ngrid during peak hours. You need to set the time interval and battery SOC. You can also set the discharge power (maximum"
+  },
+  {
+    "chunk_id": "p46_c3",
+    "page_num": 46,
+    "text": "the time interval and battery SOC. You can also set the discharge power (maximum discharge\npercentage of the battery). In Grid First mode, the actual discharge energy of the battery will not exceed the set percentage.\nOff-grid State\nIn case of grid power failure, the system will automatically get into the off-grid state (you can disable this function as instructed\nin Section 9.1).\nIn this mode, the EPS output port will output voltage, and the"
+  },
+  {
+    "chunk_id": "p46_c4",
+    "page_num": 46,
+    "text": "in Section 9.1).\nIn this mode, the EPS output port will output voltage, and the system will supply power to the load using the battery and solar\npower. Note that in this mode, the maximum output power of the hybrid inverter is its rated power, so the load power at the EPS port\nshould not exceed the rated power.\nNote:\n1. In Grid First mode or Bat First mode, you can only set one period on the LCD screen. If you need to set more periods, please"
+  },
+  {
+    "chunk_id": "p46_c5",
+    "page_num": 46,
+    "text": "n only set one period on the LCD screen. If you need to set more periods, please\nuse Invt Solar App.\n2. To charge the battery by AC power, you need to enter your login password and then enable the AC Charge function.\n8.2.2 Generator Operation Mode\nWhen sunlight is weak and there is no power from the grid, the battery will output off-grid power to supply energy to critical\nloads. When the battery SOC falls below the set value, the generator will"
+  },
+  {
+    "chunk_id": "p46_c6",
+    "page_num": 46,
+    "text": "itical\nloads. When the battery SOC falls below the set value, the generator will start working, prioritizing energy supply to critical loads. Any\nsurplus energy from the generator will be stored in the battery. When the grid returns to normal, the inverter will detect the grid voltage\nand send a command to disconnect the signals for the generator's dry contact and relay. The system will then return to the basic operation\nmode, as previously"
+  },
+  {
+    "chunk_id": "p46_c7",
+    "page_num": 46,
+    "text": "nd relay. The system will then return to the basic operation\nmode, as previously described.\nSolar Panels\nWLAN\nGPRS Cloud Monitoring\nWeb Interface\nMobile Terminal\nPower Grid\nRegular Household Load\nCurrent Transformer\nGenerator\nCritical Load\nBattery"
+  },
+  {
+    "chunk_id": "p47_c1",
+    "page_num": 47,
+    "text": "Single-phase Hybrid Solar Inverter System Maintenance\n47\n8.2.3 Smart Load Operation Mode\nThe inverter's generator interface can connect not only to generators but also to smart loads. The combined load of smart loads\nand the EPS interface should not exceed the rated power. The operation is the same as that in the basic operation mode, and will not be\nrepeated here.\n8.2.4 Fault State\nINVT Hybrid Inverter has an intelligent control system that can"
+  },
+  {
+    "chunk_id": "p47_c2",
+    "page_num": 47,
+    "text": ".2.4 Fault State\nINVT Hybrid Inverter has an intelligent control system that can continuously monitor and adjust the state of the system. In case\nof a system fault or device fault, the fault information will be displayed on the LCD screen and the corresponding LED will be turned\non.\nNote:\nA) See Section 10.1 for more fault information.\nB) Some of the fault information is intended to remind you of possible internal faults of the inverter.\n8.2.5"
+  },
+  {
+    "chunk_id": "p47_c3",
+    "page_num": 47,
+    "text": "ion is intended to remind you of possible internal faults of the inverter.\n8.2.5 Firmware Upgrade\nDo not turn off the power during the firmware upgrade progress. The system will automatically proceed to working mode at the\nend of firmware upgrade.\n8.2.6 Self-test State\nBefore activating the working mode, the system will get into the power-on self-test state. If no fault is detected, the system will\nproceed to working mode; otherwise, it will get"
+  },
+  {
+    "chunk_id": "p47_c4",
+    "page_num": 47,
+    "text": "ult is detected, the system will\nproceed to working mode; otherwise, it will get into the fault state.\n8.2.7 Standby State\nWhen no fault is detected and a certain operating condition has not been met, the system will get into the standby state.\n8.2.8 Power-off State\nTo stop the operation of the hybrid inverter, please disconnect all energy sources to enter automatic shutdown.\nBelow are the shutdown steps:\n1. Disconnect the PV side;\n2. Turn off"
+  },
+  {
+    "chunk_id": "p47_c5",
+    "page_num": 47,
+    "text": "c shutdown.\nBelow are the shutdown steps:\n1. Disconnect the PV side;\n2. Turn off the BAT switch;\nSolar Panels\nWLAN\nGPRS\nCloud Monitoring\nWeb Interface\nMobile Terminal\nPower Grid\nRegular Household Load\nCurrent Transformer\nCritical Load\nBattery"
+  },
+  {
+    "chunk_id": "p48_c1",
+    "page_num": 48,
+    "text": "Single-phase Hybrid Solar Inverter System Maintenance\n48\n3. Disconnect the power grid. Both the LED light and LCD screen will be turned off.\nNote: At the end of the above steps, please wait at least 5 minutes before proceeding to other operations.\nNOTE\nAt the end of the above steps, please wait at least 5 minutes before proceeding to other operations.\n8.3 Setting Inverter Parameters via Invt Solar App\nNote: To ensure normal operation of the"
+  },
+  {
+    "chunk_id": "p48_c2",
+    "page_num": 48,
+    "text": "g Inverter Parameters via Invt Solar App\nNote: To ensure normal operation of the inverter, use Invt Solar App to set the parameters of the hybrid inverter first.\nNOTE\nTo ensure normal operation of the inverter, please use Invt Solar App to set the parameters of the hybrid inverter\nfirst.\nInvt Solar App is a mobile App that can communicate with the hybrid inverter via Wi-Fi or GPRS. It allows you to:\n1. Check the running data, software version"
+  },
+  {
+    "chunk_id": "p48_c3",
+    "page_num": 48,
+    "text": "via Wi-Fi or GPRS. It allows you to:\n1. Check the running data, software version and fault information of the inverter;\n2. Set the grid parameters and communication parameters of the inverter;\n3. Perform maintenance of the inverter;\n4. Update the software version of the inverter.\nChapter 9 System Maintenance\nThe INVT hybrid inverter has undergone a series of tests before delivery. To maintain and extend the service life of the inverter,\nyou need"
+  },
+  {
+    "chunk_id": "p48_c4",
+    "page_num": 48,
+    "text": "fore delivery. To maintain and extend the service life of the inverter,\nyou need to perform necessary routine maintenance in addition to using it in strict accordance with this Manual.\nMake sure the inverter is disconnected from the power supply.\nWARNING\nTo operate the inverter, please wear personal protective equipment.\n9.1 Regular Maintenance of Inverter\nMaintenance\nItem\nProcess\nInterval\nSaving\nthe\ninverter's\nrunning data\nUse the monitoring"
+  },
+  {
+    "chunk_id": "p48_c5",
+    "page_num": 48,
+    "text": "ance\nItem\nProcess\nInterval\nSaving\nthe\ninverter's\nrunning data\nUse the monitoring software to read the inverter data in real time, and back up the\nrecorded data periodically. Save the running data, parameters and logs of the\ninverter recorded by the monitoring software to a file. Check the monitoring\nsoftware and view the parameter settings of the inverter through the hand-held\ndevice.\nEvery quarter\nInverter\nRunning\ncondition\nof\nthe inverter"
+  },
+  {
+    "chunk_id": "p48_c6",
+    "page_num": 48,
+    "text": "h the hand-held\ndevice.\nEvery quarter\nInverter\nRunning\ncondition\nof\nthe inverter\nObserve whether the inverter is installed securely, damaged or deformed. Check\nif there is any abnormal sound during operation. Check the variables when the\nsystem is running in on-grid state. Check whether the heating of the inverter\nhousing is normal, and use the thermal imager to monitor the heating of the\nsystem.\nEvery\nsix\nmonths\nCleaning the\ninverter\nCheck the"
+  },
+  {
+    "chunk_id": "p48_c7",
+    "page_num": 48,
+    "text": "itor the heating of the\nsystem.\nEvery\nsix\nmonths\nCleaning the\ninverter\nCheck the ambient humidity and dust around the inverter. If they affect the heat\ndissipation of the inverter, shut down the inverter and turn off the power supply,\nand clean the inverter with a soft brush or dry cloth after it cools down.\nEvery\nsix\nmonths\nDC switch\nCheck whether the DC switch functions properly by turning it on and off 10 times\nconsecutively.\nEvery year"
+  },
+  {
+    "chunk_id": "p49_c1",
+    "page_num": 49,
+    "text": "Single-phase Hybrid Solar Inverter System Maintenance\n49\nMaintenance\nItem\nProcess\nInterval\nElectrical\nConnection\nCheck whether the cable connections and the terminals of the inverter become\nloose. Check the cables for damage, especially whether there are any cuts on the\ncable sheath that may come in contact with metal surface.\nEvery\nsix\nmonths\nSealing\nCheck whether the sealing of the cable holes meets the requirements. If any\ncable hole is not"
+  },
+  {
+    "chunk_id": "p49_c2",
+    "page_num": 49,
+    "text": "the sealing of the cable holes meets the requirements. If any\ncable hole is not sealed or shows a large sealing gap, re-seal it.\nEvery year\nSafety\nfunction\nCheck the LCD screen and the system shutdown function. Simulate a shutdown\nand check the shutdown signal communication. Check the warning labels and\nreplace them if necessary.\nEvery year\n9.2 Powering Off the Inverter\nDANGER\n•To perform maintenance of the inverter, please power off the"
+  },
+  {
+    "chunk_id": "p49_c3",
+    "page_num": 49,
+    "text": "he Inverter\nDANGER\n•To perform maintenance of the inverter, please power off the inverter so as to avoid damage to the inverter and\navoid the risk of electric shock.\n•When the inverter is powered off, it will take time for the internal components to discharge. Please wait for the\ntime period specified on the label until the inverter is fully discharged.\nStep 1: Disconnect the on-grid AC circuit breaker of the inverter.\nStep 2: Disconnect the"
+  },
+  {
+    "chunk_id": "p49_c4",
+    "page_num": 49,
+    "text": "isconnect the on-grid AC circuit breaker of the inverter.\nStep 2: Disconnect the back-up AC circuit breaker of the inverter.\nStep 3: Disconnect the EPS circuit breaker between the inverter and battery.\n9.3 Removing the Inverter\nStep 1: Disconnect all electrical connections of the inverter, including the DC wire, AC wire, communication cable,\ncommunication module and grounding wire.\nStep 2: Remove the inverter from the mounting bracket.\nStep 3:"
+  },
+  {
+    "chunk_id": "p49_c5",
+    "page_num": 49,
+    "text": "d grounding wire.\nStep 2: Remove the inverter from the mounting bracket.\nStep 3: Remove the mounting bracket.\nStep 4: Keep the inverter properly for future use, according to the storage environment requirements.\n9.4 Scrapping the Inverter\nIf the inverter cannot be used any longer, dispose of the inverter according to the electrical waste disposal requirements of the\nlaws and regulations of your country/region. Do not dispose of the inverter as"
+  },
+  {
+    "chunk_id": "p49_c6",
+    "page_num": 49,
+    "text": "e\nlaws and regulations of your country/region. Do not dispose of the inverter as household waste."
+  },
+  {
+    "chunk_id": "p50_c1",
+    "page_num": 50,
+    "text": "Single-phase Hybrid Solar Inverter Troubleshooting\n50\nChapter 10 Troubleshooting\nFault Codes and Troubleshooting\nWARNING\nIf you are not professional at troubleshooting, contact your dealer for help. Please wear personal\nprotective equipment and power off the inverter before troubleshooting!\nThis Chapter lists the faults by a list of fault codes, so that you can find troubleshooting actions quickly.\nYou can use the following methods to do"
+  },
+  {
+    "chunk_id": "p50_c2",
+    "page_num": 50,
+    "text": "an find troubleshooting actions quickly.\nYou can use the following methods to do troubleshooting. If they cannot help you, contact our After-sales Service Center.\nPlease provide the following information to our After-sales Service Center so that we can help you more quickly.\n Model No. of the inverter: ;\n SN of the inverter: ;\n System version of the inverter — Version 1: ;\n— Version 2: ;\n— MCU software version: ;\n Fault code: ;\n"
+  },
+  {
+    "chunk_id": "p50_c3",
+    "page_num": 50,
+    "text": "verter — Version 1: ;\n— Version 2: ;\n— MCU software version: ;\n Fault code: ;\n\nInstallation environment of the inverter: ;\nDescription of fault: ."
+  },
+  {
+    "chunk_id": "p51_c1",
+    "page_num": 51,
+    "text": "Actions: Actions"
+  },
+  {
+    "chunk_id": "p51_c2",
+    "page_num": 51,
+    "text": "Fault Type: PV voltage error | Fault Code: 01-01 | Fault Information: PV reverse connection | Actions: Check if the PV panel polarity is reversed."
+  },
+  {
+    "chunk_id": "p51_c3",
+    "page_num": 51,
+    "text": "Fault Type: PV voltage error | Fault Code: 01-02 | Fault Information: High PV voltage | Actions: Check whether the PV panel is connected properly, and whether the PV voltage is higher than the maximum working voltage of the inverter."
+  },
+  {
+    "chunk_id": "p51_c4",
+    "page_num": 51,
+    "text": "Fault Type: PV voltage error | Fault Code: 01-03 | Fault Information: Short circuit of PV panel | Actions: Check whether the PV panel is short-circuited."
+  },
+  {
+    "chunk_id": "p51_c5",
+    "page_num": 51,
+    "text": "Fault Type: PV voltage error | Fault Code: 01-04 | Fault Information: Short circuit of PV1 | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p51_c6",
+    "page_num": 51,
+    "text": "Fault Type: PV voltage error | Fault Code: 01-05 | Fault Information: Short circuit of PV2 | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p51_c7",
+    "page_num": 51,
+    "text": "Fault Type: PV voltage error | Fault Code: 01-06 | Fault Information: PV1 reverse connection | Actions: Check if the PV1 panel polarity is reversed."
+  },
+  {
+    "chunk_id": "p51_c8",
+    "page_num": 51,
+    "text": "Fault Type: PV voltage error | Fault Code: 01-07 | Fault Information: PV2 reverse connection | Actions: Check if the PV2 panel polarity is reversed."
+  },
+  {
+    "chunk_id": "p51_c9",
+    "page_num": 51,
+    "text": "Fault Type: Bus voltage error | Fault Code: 03-01 | Fault Information: Low Bus voltage | Actions: This fault usually occurs in the early morning. Please check the cleanliness of the PV panel surface."
+  },
+  {
+    "chunk_id": "p51_c10",
+    "page_num": 51,
+    "text": "Fault Type: Bus voltage error | Fault Code: 03-02 | Fault Information: High Bus voltage | Actions: Check whether the PV panel is connected properly, and whether the PV voltage is higher than the maximum working voltage of the inverter."
+  },
+  {
+    "chunk_id": "p51_c11",
+    "page_num": 51,
+    "text": "Fault Type: Bus voltage error | Fault Code: 03-04 | Fault Information: Over-voltage of hardware Bus | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p51_c12",
+    "page_num": 51,
+    "text": "Fault Type: Over- current | Fault Code: 05-01 | Fault Information: Over-current of inverter hardware | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p51_c13",
+    "page_num": 51,
+    "text": "Fault Type: Over- current | Fault Code: 05-02 | Fault Information: Over-current of inverter software | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p51_c14",
+    "page_num": 51,
+    "text": "Fault Type: Over- current | Fault Code: 05-03 | Fault Information: Over-current of boost hardware | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p51_c15",
+    "page_num": 51,
+    "text": "Fault Type: Over- current | Fault Code: 05-04 | Fault Information: Over-current of boost software | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p51_c16",
+    "page_num": 51,
+    "text": "Fault Type: Over- current | Fault Code: 05-05 | Fault Information: Auxiliary power hardware TZ failure | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p51_c17",
+    "page_num": 51,
+    "text": "Fault Type: Over- current | Fault Code: 05-06 | Fault Information: TZ Over- voltage of Bus hardware | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p51_c18",
+    "page_num": 51,
+    "text": "Fault Type: Over- current | Fault Code: 05-07 | Fault Information: Hardware TZ failure at LLC side | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p51_c19",
+    "page_num": 51,
+    "text": "Fault Type: Over- current | Fault Code: 05-08 | Fault Information: Over-current of buck-boost software | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p51_c20",
+    "page_num": 51,
+    "text": "Fault Type: Temperatu re error | Fault Code: 06-01 | Fault Information: Abnormal inverter temperature | Actions: Check the inverter temperature. If the temperature is too high, cool the inverter down before use."
+  },
+  {
+    "chunk_id": "p51_c21",
+    "page_num": 51,
+    "text": "Fault Type: Temperatu re error | Fault Code: 06-02 | Fault Information: Abnormal Boost temperature | Actions: Check the inverter temperature. If the temperature is too high, cool the inverter down before use."
+  },
+  {
+    "chunk_id": "p51_c22",
+    "page_num": 51,
+    "text": "Fault Type: Temperatu re error | Fault Code: 06-03 | Fault Information: Abnormal radiator temperature | Actions: Check the inverter temperature. If the temperature is too high, cool the inverter down before use. Actions"
+  },
+  {
+    "chunk_id": "p52_c1",
+    "page_num": 52,
+    "text": "Fault Type: Temperatu re error | Fault Code: 06-04 | Fault Information: Abnormal ambient temperature | Actions: Check the inverter temperature. If the temperature is too high, cool the inverter down before use. Actions"
+  },
+  {
+    "chunk_id": "p52_c2",
+    "page_num": 52,
+    "text": "Fault Type: Temperatu re error | Fault Code: 06-05 | Fault Information: Abnormal buck-boost temperature | Actions: Check the inverter temperature. If the temperature is too high, cool the inverter down before use. Actions"
+  },
+  {
+    "chunk_id": "p52_c3",
+    "page_num": 52,
+    "text": "Fault Type: Temperatu re error | Fault Code: 06-06 | Fault Information: Open circuit of NTC thermistor | Actions: Check the inverter temperature. If the temperature is too high, cool the inverter down before use. Actions"
+  },
+  {
+    "chunk_id": "p52_c4",
+    "page_num": 52,
+    "text": "Fault Type: Insulation monitoring error | Fault Code: 07-01 | Fault Information: Insulation monitoring error | Actions: Check whether the inverter and PV panel are grounded reliably. Power off the inverter for 5 minutes and then power it on again. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p52_c5",
+    "page_num": 52,
+    "text": "Fault Type: Driver error | Fault Code: 08-01 | Fault Information: Driver error | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p52_c6",
+    "page_num": 52,
+    "text": "Fault Type: Communic ation error | Fault Code: 09-01 | Fault Information: Communicatio n error from ARM to master DSP | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p52_c7",
+    "page_num": 52,
+    "text": "Fault Type: Communic ation error | Fault Code: 09-02 | Fault Information: Communicatio n error from master DSP to ARM | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p52_c8",
+    "page_num": 52,
+    "text": "Fault Type: Communic ation error | Fault Code: 09-03 | Fault Information: Communicatio n error from ARM to slave DSP | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p52_c9",
+    "page_num": 52,
+    "text": "Fault Type: Communic ation error | Fault Code: 09-04 | Fault Information: Communicatio n error from slave DSP to ARM | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p52_c10",
+    "page_num": 52,
+    "text": "Fault Type: Communic ation error | Fault Code: 09-05 | Fault Information: Communicatio n error between master and slave chips - master chip failure | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p52_c11",
+    "page_num": 52,
+    "text": "Fault Type: Communic ation error | Fault Code: 09-06 | Fault Information: Communicatio n error between master and slave chips - slave chip failure | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p52_c12",
+    "page_num": 52,
+    "text": "Fault Type: Communic ation error | Fault Code: 09-07 | Fault Information: Communicatio n error between DSP and AFCI | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p52_c13",
+    "page_num": 52,
+    "text": "Fault Type: Leakage current error | Fault Code: 10-01 | Fault Information: High static leakage current | Actions: 1. If the fault occurs occasionally, it may be caused by accidental abnormality of external cables. You can restart the inverter to resume normal operation. 2. If the fault occurs frequently or lasts long, check whether the PV string is grounded reliably."
+  },
+  {
+    "chunk_id": "p52_c14",
+    "page_num": 52,
+    "text": "Fault Type: Leakage current error | Fault Code: 10-02 | Fault Information: Abrupt fault of 30mA | Actions: 1. If the fault occurs occasionally, it may be caused by accidental abnormality of external cables. You can restart the inverter to resume normal operation. 2. If the fault occurs frequently or lasts long, check whether the PV string is grounded reliably."
+  },
+  {
+    "chunk_id": "p52_c15",
+    "page_num": 52,
+    "text": "Fault Type: Leakage current error | Fault Code: 10-03 | Fault Information: Abrupt fault of 60mA | Actions: 1. If the fault occurs occasionally, it may be caused by accidental abnormality of external cables. You can restart the inverter to resume normal operation. 2. If the fault occurs frequently or lasts long, check whether the PV string is grounded reliably."
+  },
+  {
+    "chunk_id": "p52_c16",
+    "page_num": 52,
+    "text": "Fault Type: Leakage current error | Fault Code: 10-04 | Fault Information: Abrupt fault of 150mA | Actions: 1. If the fault occurs occasionally, it may be caused by accidental abnormality of external cables. You can restart the inverter to resume normal operation. 2. If the fault occurs frequently or lasts long, check whether the PV string is grounded reliably. Actions"
+  },
+  {
+    "chunk_id": "p53_c1",
+    "page_num": 53,
+    "text": "Fault Type: Relay failure | Fault Code: 11-01 | Fault Information: Open circuit of relay | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p53_c2",
+    "page_num": 53,
+    "text": "Fault Type: Relay failure | Fault Code: 11-02 | Fault Information: Short circuit of relay | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p53_c3",
+    "page_num": 53,
+    "text": "Fault Type: Internal fan failure | Fault Code: 12-01 | Fault Information: Internal fan failure | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p53_c4",
+    "page_num": 53,
+    "text": "Fault Type: DCI error | Fault Code: 14-01 | Fault Information: DCI error of R- phase | Actions: Check whether the inverter and PV panel are grounded reliably. Power off the inverter for 5 minutes and then power it on again. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p53_c5",
+    "page_num": 53,
+    "text": "Fault Type: Consistenc y error | Fault Code: 19-01 | Fault Information: Inconsistent AC voltage values | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p53_c6",
+    "page_num": 53,
+    "text": "Fault Type: Consistenc y error | Fault Code: 19-02 | Fault Information: Inconsistent Bus voltage values | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p53_c7",
+    "page_num": 53,
+    "text": "Fault Type: Consistenc y error | Fault Code: 19-03 | Fault Information: Inconsistent ISO voltage values | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p53_c8",
+    "page_num": 53,
+    "text": "Fault Type: Consistenc y error | Fault Code: 19-04 | Fault Information: Inconsistent PV voltage values | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p53_c9",
+    "page_num": 53,
+    "text": "Fault Type: Consistenc y error | Fault Code: 19-05 | Fault Information: Inconsistent GFCI | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p53_c10",
+    "page_num": 53,
+    "text": "Fault Type: Consistenc y error | Fault Code: 19-06 | Fault Information: Bus voltage sampling error | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p53_c11",
+    "page_num": 53,
+    "text": "Fault Type: Consistenc y error | Fault Code: 19-07 | Fault Information: PV current sampling error | Actions: Restart the inverter. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p53_c12",
+    "page_num": 53,
+    "text": "Fault Type: AC voltage error | Fault Code: 31-01 | Fault Information: Level-1 under- voltage of AC power | Actions: 1. If the fault occurs occasionally, it may be caused by momentary abnormality of the power grid. The inverter will resume normal operation when the power grid gets back to normal. 2. If the fault occurs frequently, check whether the power grid is connected properly."
+  },
+  {
+    "chunk_id": "p53_c13",
+    "page_num": 53,
+    "text": "Fault Type: AC voltage error | Fault Code: 31-02 | Fault Information: Level-1 over- voltage of AC power | Actions: 1. If the fault occurs occasionally, it may be caused by momentary abnormality of the power grid. The inverter will resume normal operation when the power grid gets back to normal. 2. If the fault occurs frequently, check whether the power grid is connected properly."
+  },
+  {
+    "chunk_id": "p53_c14",
+    "page_num": 53,
+    "text": "Fault Type: AC voltage error | Fault Code: 31-03 | Fault Information: No AC voltage | Actions: Check whether the AC power is connected properly."
+  },
+  {
+    "chunk_id": "p53_c15",
+    "page_num": 53,
+    "text": "Fault Type: AC voltage error | Fault Code: 31-04 | Fault Information: Level-2 under- voltage of AC power | Actions: 1. If the fault occurs occasionally, it may be caused by momentary abnormality of the power grid. The inverter will resume normal operation when the power grid gets back to normal. 2. If the fault occurs frequently, check whether the power grid is connected properly."
+  },
+  {
+    "chunk_id": "p53_c16",
+    "page_num": 53,
+    "text": "Fault Type: AC voltage error | Fault Code: 31-05 | Fault Information: Level-2 over- voltage of AC power | Actions: 1. If the fault occurs occasionally, it may be caused by momentary abnormality of the power grid. The inverter will resume normal operation when the power grid gets back to normal. 2. If the fault occurs frequently, check whether the power grid is connected properly."
+  },
+  {
+    "chunk_id": "p53_c17",
+    "page_num": 53,
+    "text": "Fault Type: AC voltage error | Fault Code: 31-06 | Fault Information: Startup under- voltage of AC power | Actions: 1. If the fault occurs occasionally, it may be caused by momentary abnormality of the power grid. The inverter will resume normal operation when the power grid gets back to normal. 2. If the fault occurs frequently, check whether the power grid is connected properly."
+  },
+  {
+    "chunk_id": "p53_c18",
+    "page_num": 53,
+    "text": "Fault Type: AC voltage error | Fault Code: 31-07 | Fault Information: Startup over- voltage of AC power | Actions: 1. If the fault occurs occasionally, it may be caused by momentary abnormality of the power grid. The inverter will resume normal operation when the power grid gets back to normal. 2. If the fault occurs frequently, check whether the power grid is connected properly."
+  },
+  {
+    "chunk_id": "p53_c19",
+    "page_num": 53,
+    "text": "Fault Type: AC voltage error | Fault Code: 31-08 | Fault Information: Transient over- voltage of interruptions | Actions: 1. If the fault occurs occasionally, it may be caused by momentary abnormality of the power grid. The inverter will resume normal operation when the power grid gets back to normal. 2. If the fault occurs frequently, check whether the power grid is connected properly."
+  },
+  {
+    "chunk_id": "p53_c20",
+    "page_num": 53,
+    "text": "Fault Type: AC voltage error | Fault Code: 31-09 | Fault Information: Anti-islanding over-voltage | Actions: 1. If the fault occurs occasionally, it may be caused by momentary abnormality of the power grid. The inverter will resume normal operation when the power grid gets back to normal. 2. If the fault occurs frequently, check whether the power grid is connected properly."
+  },
+  {
+    "chunk_id": "p53_c21",
+    "page_num": 53,
+    "text": "Fault Type: AC voltage error | Fault Code: 31-10 | Fault Information: Oscillation of grid voltage | Actions: 1. If the fault occurs occasionally, it may be caused by momentary abnormality of the power grid. The inverter will resume normal operation when the power grid gets back to normal. 2. If the fault occurs frequently, check whether the power grid is connected properly."
+  },
+  {
+    "chunk_id": "p53_c22",
+    "page_num": 53,
+    "text": "Fault Type: AC frequency error | Fault Code: 33-01 | Fault Information: Level-1 under- frequency of AC power | Actions: 1. If the fault occurs occasionally, it may be caused by momentary abnormality of the power grid. The inverter will Actions"
+  },
+  {
+    "chunk_id": "p54_c1",
+    "page_num": 54,
+    "text": "Fault Type: AC frequency error | Fault Code: 33-02 | Fault Information: Level-1 over- frequency of AC power | Actions: resume normal operation when the power grid gets back to normal. 2. If the fault occurs frequently, check whether the power grid is connected properly."
+  },
+  {
+    "chunk_id": "p54_c2",
+    "page_num": 54,
+    "text": "Fault Type: AC frequency error | Fault Code: 33-03 | Fault Information: Level-2 under- frequency of AC power | Actions: resume normal operation when the power grid gets back to normal. 2. If the fault occurs frequently, check whether the power grid is connected properly."
+  },
+  {
+    "chunk_id": "p54_c3",
+    "page_num": 54,
+    "text": "Fault Type: AC frequency error | Fault Code: 33-04 | Fault Information: Level-2 over- frequency of AC power | Actions: resume normal operation when the power grid gets back to normal. 2. If the fault occurs frequently, check whether the power grid is connected properly."
+  },
+  {
+    "chunk_id": "p54_c4",
+    "page_num": 54,
+    "text": "Fault Type: AC frequency error | Fault Code: 33-05 | Fault Information: Startup under- frequency of AC power | Actions: resume normal operation when the power grid gets back to normal. 2. If the fault occurs frequently, check whether the power grid is connected properly."
+  },
+  {
+    "chunk_id": "p54_c5",
+    "page_num": 54,
+    "text": "Fault Type: AC frequency error | Fault Code: 33-06 | Fault Information: Startup over- frequency of AC power | Actions: resume normal operation when the power grid gets back to normal. 2. If the fault occurs frequently, check whether the power grid is connected properly."
+  },
+  {
+    "chunk_id": "p54_c6",
+    "page_num": 54,
+    "text": "Fault Type: Remote shutdown | Fault Code: 37-01 | Fault Information: Remote shutdown instruction | Actions: Check whether any one is trying to shut down the inverter remotely."
+  },
+  {
+    "chunk_id": "p54_c7",
+    "page_num": 54,
+    "text": "Fault Type: AFCI error | Fault Code: 38-01 | Fault Information: Failure of PV string 1 | Actions: Please turn off the inverter and open the input and output switches, and turn on the inverter again 5 minutes later. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p54_c8",
+    "page_num": 54,
+    "text": "Fault Type: AFCI error | Fault Code: 38-02 | Fault Information: Failure of PV string 2 | Actions: Please turn off the inverter and open the input and output switches, and turn on the inverter again 5 minutes later. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p54_c9",
+    "page_num": 54,
+    "text": "Fault Type: Power-on self-test error of AFCI | Fault Code: 39-01 | Fault Information: Power-on self- test error of PV string 1 | Actions: Please turn off the inverter and open the input and output switches, and turn on the inverter again 5 minutes later. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p54_c10",
+    "page_num": 54,
+    "text": "Fault Type: Power-on self-test error of AFCI | Fault Code: 39-02 | Fault Information: Power-on self- test error of PV string 2 | Actions: Please turn off the inverter and open the input and output switches, and turn on the inverter again 5 minutes later. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p54_c11",
+    "page_num": 54,
+    "text": "Fault Type: AutoTest error | Fault Code: 41-01 | Fault Information: AutoTest failure | Actions: Please turn off the inverter and open the input and output switches, and turn on the inverter again 5 minutes later. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p54_c12",
+    "page_num": 54,
+    "text": "Fault Type: N-PE fault | Fault Code: 42-01 | Fault Information: N-PE voltage error | Actions: Check whether the AC wires are connected properly and reliably to the inverter."
+  },
+  {
+    "chunk_id": "p54_c13",
+    "page_num": 54,
+    "text": "Fault Type: Power-on self-test error of leakage current | Fault Code: 43-01 | Fault Information: Leakage current sensor failure | Actions: Please turn off the inverter and open the input and output switches, and turn on the inverter again 5 minutes later. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p54_c14",
+    "page_num": 54,
+    "text": "Fault Type: PV string detection error | Fault Code: 44-01 | Fault Information: PV string failure | Actions: Please turn off the inverter and open the input and output switches, and turn on the inverter again 5 minutes later. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p54_c15",
+    "page_num": 54,
+    "text": "Fault Type: Auxiliary power error | Fault Code: 45-01 | Fault Information: Auxiliary power failure | Actions: Please turn off the inverter and open the input and output switches, and turn on the inverter again 5 minutes later. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p54_c16",
+    "page_num": 54,
+    "text": "Fault Type: Short circuit of EPS | Fault Code: 46-01 | Fault Information: Short circuit of EPS | Actions: Check whether the output wiring is correct at the EPS port."
+  },
+  {
+    "chunk_id": "p54_c17",
+    "page_num": 54,
+    "text": "Fault Type: Parallel Fault | Fault Code: 40-1 | Fault Information: Multiple Master Unit Fault | Actions: Check the master-slave settings."
+  },
+  {
+    "chunk_id": "p54_c18",
+    "page_num": 54,
+    "text": "Fault Type: Parallel Fault | Fault Code: 40-2 | Fault Information: Parallel CAN Communicatio n Fault | Actions: Check the parallel CAN connection."
+  },
+  {
+    "chunk_id": "p54_c19",
+    "page_num": 54,
+    "text": "Fault Type: Parallel Fault | Fault Code: 40-3 | Fault Information: Master Unit Lost Fault | Actions: 1. Check the parallel CAN connection. 2. Check the master-slave settings. Actions"
+  },
+  {
+    "chunk_id": "p55_c1",
+    "page_num": 55,
+    "text": "Fault Type: Parallel Fault | Fault Code: 40-4 | Fault Information: Synchronizatio n zero- crossing Fault | Actions: 1. Check the parallel CAN connection. 2. Check the master-slave settings."
+  },
+  {
+    "chunk_id": "p56_c1",
+    "page_num": 56,
+    "text": "Fault Type: Fan Malfunction | Fault Code: 01-07 | Fault Information: Internal fan 1 | Actions: Please turn off the inverter and open the input and output switches, and turn on the inverter again 5 minutes later. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p56_c2",
+    "page_num": 56,
+    "text": "Fault Type: Fan Malfunction | Fault Code: 01-01 | Fault Information: External fan 1 | Actions: Please turn off the inverter and open the input and output switches, and turn on the inverter again 5 minutes later. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p56_c3",
+    "page_num": 56,
+    "text": "Fault Type: Fan Malfunction | Fault Code: 01-02 | Fault Information: External fan 2 | Actions: Please turn off the inverter and open the input and output switches, and turn on the inverter again 5 minutes later. If the fault still exists, contact your dealer."
+  },
+  {
+    "chunk_id": "p56_c4",
+    "page_num": 56,
+    "text": "Fault Type: Communicat ion of anti- reflux meter | Fault Code: 04-01 | Fault Information: Meter failure | Actions: Check whether the smart meter is connected properly and supplies power normally."
+  },
+  {
+    "chunk_id": "p56_c5",
+    "page_num": 56,
+    "text": "Fault Type: Communicat ion of anti- reflux meter | Fault Code: 04-08 | Fault Information: Communication error of meter | Actions: Check whether the smart meter is connected properly and supplies power normally."
+  },
+  {
+    "chunk_id": "p56_c6",
+    "page_num": 56,
+    "text": "Fault Type: Communicat ion of anti- reflux meter | Fault Code: 04-16 | Fault Information: CT cable error | Actions: Check whether the CT cable is connected properly."
+  },
+  {
+    "chunk_id": "p56_c7",
+    "page_num": 56,
+    "text": "Fault Type: Out-of-range grid voltage alarm | Fault Code: 05-00 | Fault Information: Out-of-range voltage alarm | Actions: 1. If the fault occurs occasionally, it may be caused by momentary abnormality of the power grid. The inverter will resume normal operation when the power grid gets back to normal. 2. If the fault occurs frequently, check whether the power grid is connected properly."
+  },
+  {
+    "chunk_id": "p56_c8",
+    "page_num": 56,
+    "text": "Fault Type: Generator port out-of- range alarm | Fault Code: 05-01 | Fault Information: Generator out-of- range alarm | Actions: Restart the generator. If the fault persists, contact the dealer."
+  },
+  {
+    "chunk_id": "p56_c9",
+    "page_num": 56,
+    "text": "Fault Type: Short circuit of PV | Fault Code: 06-01 | Fault Information: Short circuit of PV1 | Actions: Check whether the PV input is normal and whether the circuit is short."
+  },
+  {
+    "chunk_id": "p56_c10",
+    "page_num": 56,
+    "text": "Fault Type: Short circuit of PV | Fault Code: 06-02 | Fault Information: Short circuit of PV2 | Actions: Check whether the PV input is normal and whether the circuit is short."
+  },
+  {
+    "chunk_id": "p56_c11",
+    "page_num": 56,
+    "text": "Fault Type: Overload | Fault Code: 07-01 | Fault Information: EPS overload | Actions: Reduce the load at the EPS port."
+  },
+  {
+    "chunk_id": "p56_c12",
+    "page_num": 56,
+    "text": "Fault Type: Full battery | Fault Code: 46-01 | Fault Information: Full battery | Actions: The battery is fully charged."
+  },
+  {
+    "chunk_id": "p56_c13",
+    "page_num": 56,
+    "text": "Fault Type: Low battery voltage | Fault Code: 47-01 | Fault Information: The battery needs to be charged. | Actions: Please charge the battery soon."
+  },
+  {
+    "chunk_id": "p56_c14",
+    "page_num": 56,
+    "text": "Fault Type: Low battery voltage | Fault Code: 47-02 | Fault Information: The battery can only be charged. | Actions: Check the mode settings and charge the battery."
+  },
+  {
+    "chunk_id": "p56_c15",
+    "page_num": 56,
+    "text": "Fault Type: Low battery voltage | Fault Code: 07-01 | Fault Information: EPS Power Exceeds 1.5x | Actions: Check the mode settings and charge the battery."
+  },
+  {
+    "chunk_id": "p56_c16",
+    "page_num": 56,
+    "text": "Fault Type: Low battery voltage | Fault Code: 07-02 | Fault Information: EPS Power Exceeds 1.2x | Actions: Check the mode settings and charge the battery."
+  },
+  {
+    "chunk_id": "p56_c17",
+    "page_num": 56,
+    "text": "Fault Type: Low battery voltage | Fault Code: 07-03 | Fault Information: EPS Power Exceeds 1.1x | Actions: Check the mode settings and charge the battery."
+  },
+  {
+    "chunk_id": "p56_c18",
+    "page_num": 56,
+    "text": "Fault Type: Low battery voltage | Fault Code: 07-04 | Fault Information: EPS Current Exceeds 1.5x | Actions: Check the mode settings and charge the battery."
+  },
+  {
+    "chunk_id": "p57_c1",
+    "page_num": 57,
+    "text": "Fault Type: Low battery voltage | Fault Code: 07-05 | Fault Information: EPS Current Exceeds 1.2x | Actions: Check the mode settings and charge the battery."
+  },
+  {
+    "chunk_id": "p57_c2",
+    "page_num": 57,
+    "text": "Fault Type: Low battery voltage | Fault Code: 07-06 | Fault Information: EPS Current Exceeds 1.1x | Actions: Check the mode settings and charge the battery."
+  },
+  {
+    "chunk_id": "p58_c1",
+    "page_num": 58,
+    "text": "Single-phase Hybrid Solar Inverter Product Specifications\n58\nChapter 11 Product Specifications"
+  },
+  {
+    "chunk_id": "p59_c1",
+    "page_num": 59,
+    "text": "Single-phase Hybrid Solar Inverter Product Specifications\n59\nXD7KTL\nXD8KTL\nXD10KTL\nBattery Parameters\nBattery type\nLithium battery or lead-acid battery\nBattery voltage (V)\n40-60\nMaximum\ncharge\nand\ndischarge current (A)\n175\n190\n220\nCommunication mode\nCAN, 485\nDC input\nMaximum input voltage (V)\n600\nStartup On-grid Voltage (V)\n120\nMPPT voltage\n100-550\nMPPT channels\n2\nNumber of MPPT Strings per\nChannel\n1/2\nMaximum input current (A)\n20/20+20\nMaximum"
+  },
+  {
+    "chunk_id": "p59_c2",
+    "page_num": 59,
+    "text": "umber of MPPT Strings per\nChannel\n1/2\nMaximum input current (A)\n20/20+20\nMaximum input short-circuit\ncurrent (A)\n30/30+30\nAC output\nRated output power (W)\n7000\n8000\n10000\nMaximum output power (VA)\n7700\n8800\n11000\nMaximum output current (A)\n35\n40\n50\nRated voltage (V)\n220/230\nRated frequency (Hz)\n50/60\nTotal harmonic distortion of\ncurrent (@ rated power)\n＜3% (rated power)\nPower factor\n0.8 lead ~ 0.8 lag\nEPS output\nRated voltage (V)\n220/230\n220/230"
+  },
+  {
+    "chunk_id": "p59_c3",
+    "page_num": 59,
+    "text": "er)\nPower factor\n0.8 lead ~ 0.8 lag\nEPS output\nRated voltage (V)\n220/230\n220/230\n220/230\nRated output power (W)\n7000\n8000\n10000\nPeak power (KW,s)\n14, 0\n16, 10\n20, 10\nSwitching time (ms)\n＜10\nEfficiency\nMaximum efficiency\n＞98%\nEuropean efficiency\n＞97.5%\nCharge-discharge efficiency\n＞95.5%\nProtection\nDC switch\nAvailable\nAnti-islanding protection\nAvailable\nOutput overcurrent protection\nAvailable\nDC (PV/Battery) Overcurrent\nProtection\nOptional\nIV"
+  },
+  {
+    "chunk_id": "p59_c4",
+    "page_num": 59,
+    "text": "rcurrent protection\nAvailable\nDC (PV/Battery) Overcurrent\nProtection\nOptional\nIV curve scanning\nAvailable\nDC surge protection\nLevel II\nAC surge protection\nLevel II\nInsulation\nresistance\ndetection\nAvailable\nAC leak current detection\nAvailable"
+  },
+  {
+    "chunk_id": "p60_c1",
+    "page_num": 60,
+    "text": "Single-phase Hybrid Solar Inverter Product Specifications\n60\nArc fault detection\nOptional\nDisplay and communication\nDisplay\nLCD\nRS485\nSupported\nCAN\nSupported\nWIFI/4G/LAN\nSupported\nBluetooth\nSupported\nGeneral Specifications\nAmbient temperature\n-30℃～+60℃\nTopology\nHigh-frequency isolation (for battery)\nIngress protection\nIP66\nRH\n0~100%\nCommunication\nRS485 & CAN & Wi-Fi & 4G & LAN & Bluetooth\nMaximum working altitude\n(m)\n4000\nNoise\n≤40 dB\nCooling"
+  },
+  {
+    "chunk_id": "p60_c2",
+    "page_num": 60,
+    "text": "Fi & 4G & LAN & Bluetooth\nMaximum working altitude\n(m)\n4000\nNoise\n≤40 dB\nCooling mode\nSmart Air Cooling\nDisplay\nLCD\nDimension\n534 mm*440 mm*245 mm\nWeight\n31 Kg"
+  },
+  {
+    "chunk_id": "p61_c1",
+    "page_num": 61,
+    "text": "61\nHotline: +86 400 700 9997 E-mail: solar-service@invt.com.cn Website: www.invt-solar.com\nINVT Solar Technology (Shenzhen) Co., Ltd. 2th Floor, Block B, INVT Guangming\nTechnology Building, Songbai Road, Matian, Guangming District, Shenzhen, China\nThis Manual is subject to change without prior notice due to product improvements. All rights reserved. Reproduction is prohibited\nwithout prior written permission. 202408 (V1.0)"
+  }
+]
